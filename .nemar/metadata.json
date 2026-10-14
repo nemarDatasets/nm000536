@@ -1,0 +1,97 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Dakota N. Crisp": {},
+    "Maria L. Saggio": {},
+    "Jared Scott": {},
+    "William C. Stacey": {
+      "orcid": "0000-0002-8359-8057"
+    },
+    "Mitsuyoshi Nakatani": {},
+    "Stephen V. Gliske": {},
+    "Jack Lin": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7302/ejhy-5h41",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2020.02.08.940072",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000536",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000536",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health (NIH)",
+      "award_number": "AWD002118"
+    }
+  ],
+  "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata (Crisp et al., Deep Blue Data)",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "110 MB (304 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fig",
+    ".json",
+    ".m",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx"
+  ],
+  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres across North America, Europe, Australia and Japan. The dataset supports study of seizure onset and offset bifurcations (dynamotypes) and includes author-marked seizure start/stop times along with patient metadata such as age, sex, onset class, onset lobes and pathology. DC-coupled and AC-coupled recordings are distinguished, with separate onset and offset review versions for DC-coupled patients.",
+  "methods_description": "Recordings were obtained from grid or depth intracranial electrodes using each centre's clinical equipment, with only the Kyoto and Michigan amplifiers DC-coupled. Waveforms were downsampled by the authors to 100-125 Hz and converted to single-channel BrainVision float32 files, with seizure start and stop marked by the authors as events.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "seizure dynamics"
+    },
+    {
+      "term": "bifurcation"
+    },
+    {
+      "term": "dynamotypes"
+    },
+    {
+      "term": "DC shift"
+    }
+  ],
+  "source_hash": "24a6093bdfcf1e721d64dd4c9d70e96ddfafd8346cdb34aea890974757797105"
+}
