@@ -1,0 +1,22 @@
+# Epidynamics: single-channel intracranial seizure recordings (Crisp et al., Deep Blue Data doi:10.7302/ejhy-5h41)
+
+120 seizures, one per patient, from seven epilepsy centres (University of Michigan, Mayo Clinic, Hospital of the University
+of Pennsylvania, Children's Hospital of Philadelphia, University of Melbourne, University of Freiburg, Kyoto University
+Hospital), released by Crisp, Saggio, Scott, Stacey, Nakatani, Gliske and Lin on University of Michigan Deep Blue Data under
+CC BY-NC 4.0 for the study of seizure onset/offset bifurcations ("dynamotypes"; Saggio et al. 2020). Deposit methodology: all
+data are from grid or depth intracranial electrodes, recorded with each centre's clinical equipment; only Kyoto and Michigan
+amplifiers were DC-coupled.
+
+## Content (171 recordings, 13.72 h)
+- `sub-NNN/ieeg/sub-NNN_task-seizure_acq-<dconset|dcoffset|nodc>_ieeg.*`: the single-channel trace of the seizure as released
+  (`waveforms`, sampling rate `fs` = 100-125 Hz after the authors' downsampling), one channel named `iEEG` (type MISC because the
+  release does not state whether it is a grid or depth contact). DC-coupled patients have two files, the versions used for the
+  onset review (`acq-dconset`, release `DC_Coupled_onsetAll`) and the offset review (`acq-dcoffset`, `DC_Coupled_offsetAll`), which are
+  mostly identical; AC-coupled patients have `acq-nodc` (`noDC_All`). Unit microvolts assumed (not stated in the release).
+- `events.tsv`: seizure start and stop marked by the authors (`times`).
+- `participants.tsv`: Metadata.xlsx (de-identified source code, age at admission, sex, Perucca onset class, onset lobes,
+  pathology, reviewer-agreement flags), matched on the numeric id stored with each waveform. 23 waveform ids
+  have no Metadata.xlsx row (or a row with id 0); their metadata are n/a (list in code/conversion_report.json, key unmatched).
+  Each (recording group, id) is one patient with one seizure; subjects are numbered AC-coupled first, then DC-coupled, by id.
+- Not converted: simulated seizures (`*_noise_SteveStyle.mat`), reviewer markings, features and statistics; all are in
+  `sourcedata/deepblue-ejhy-5h41/` (release zip contents, MAT text-header dates reduced to day 01; manifest with sha-256).

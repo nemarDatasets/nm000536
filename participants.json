@@ -1,0 +1,43 @@
+{
+  "age": {
+    "Description": "Age at admission (Metadata.xlsx; 0 = no information -> n/a)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Biological sex (Metadata.xlsx)",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "source_id": {
+    "Description": "De-identified patient/recording code from the contributing centre (Metadata.xlsx 'Name'; e.g. HUP = Hospital of the University of Pennsylvania, I001/I003 and 'Study' = other centres' codes, NVC = NeuroVista (Melbourne), FR = Freiburg, J = Kyoto, UM = University of Michigan)"
+  },
+  "source_numeric_id": {
+    "Description": "Metadata.xlsx 'id' = the 'names' entry in the release .mat files"
+  },
+  "recording_group": {
+    "Description": "DC = DC-coupled amplifier data (Kyoto, Michigan; release DC_Coupled_* files); noDC = AC-coupled data (release noDC_All file)"
+  },
+  "perucca": {
+    "Description": "Seizure-onset pattern (Perucca et al. 2014) by a trained epileptologist: 0 unclassifiable, 1 low-voltage fast activity, 2 low-frequency high-amplitude spiking, 3 sharp activity <= 13 Hz, 4 spike-and-wave, 5 burst of high-amplitude polyspikes, 6 burst suppression, 7 delta brush"
+  },
+  "sz_location_1": {
+    "Description": "Seizure-onset lobe (front, temp, par, oc)"
+  },
+  "sz_location_2": {
+    "Description": "Second seizure-onset lobe"
+  },
+  "pathology_1": {
+    "Description": "Pathology: tumor; gas = gliosis and sclerosis; cd = cortical dysplasia; o = other"
+  },
+  "pathology_2": {
+    "Description": "Second pathology"
+  },
+  "good_onset": {
+    "Description": "1 = at least 2 of 3 reviewers agreed on the onset class"
+  },
+  "good_offset": {
+    "Description": "1 = at least 2 of 3 reviewers agreed on the offset class"
+  }
+}

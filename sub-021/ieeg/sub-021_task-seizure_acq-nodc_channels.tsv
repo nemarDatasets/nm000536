@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+iEEG	MISC	uV	n/a	n/a	100.0	n/a	n/a	good	n/a	the single intracranial channel released for this seizure (grid or depth electrode; type and contact not stated in the release)

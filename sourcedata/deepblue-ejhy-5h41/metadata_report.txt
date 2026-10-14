@@ -1,0 +1,44 @@
+== DataSet: A taxonomy of seizure dynamotypes - Code & Data ==
+Authoremail: dncrisp@umich.edu
+Creator: 
+Crisp, Dakota N.
+Saggio, Maria L.
+Scott, Jared
+Stacey, William C.
+Nakatani, Mitsuyoshi
+Gliske, Stephen V.
+Lin, Jack
+Curation Notes User: On May 31 and July 15, 2019, revised code and documentation were added to record, including enhanced context, minor corrections, and organization. See file "Epidynamics_UpdateLog_20190531.txt" for details.
+Data Set Url: route to 6q182k142
+Date Published: 2019-04-16T09:55:38+00:00
+Depositor: dncrisp@umich.edu
+Description: 
+This data and scripts are meant to test and show seizure differentiation based on bifurcation theory. A zip file is included which contains real and simulated seizure waveforms, Matlab scripts, and metadata. The matlab scripts allow for visual review validation and objective feature analysis. The file “README.txt” provides more detail about each individual file within the zip file. 
+Data citation: Crisp, D.N., Saggio, M.L., Scott, J., Stacey, W.C., Nakatani, M., Gliske, S.F., Lin, J. (2019). Epidynamics: Navigating the map of seizure dynamics - Code & Data [Data set]. University of Michigan Deep Blue Data Repository. https://doi.org/10.7302/ejhy-5h41
+Doi: doi:10.7302/ejhy-5h41
+Fundedby: National Institutes of Health (NIH)
+Grantnumber: AWD002118
+Keyword: 
+Bifurcation
+Epilepsy
+Seizure
+Divergence
+Language: 
+English
+Matlab
+Methodology: Human data were collected from seven international epilepsy centers: University of Michigan, Mayo Clinic, Hospital of the University of Pennsylvania, Children’s Hospital of Philadelphia, University of Melbourne, University of Freiburg, and Kyoto University Hospital. All patients consented to share their data according to the local institution’s review board policy. Data were de-identified EEG collected with each institution’s clinical EEG equipment.  All EEG data used in this work were from either grid or depth intracranial electrodes. All sampling rates were > 200 Hz and antialiasing filters > 100 Hz, but there was variability between centers (XLTek, Nicolet, Natus, Nihon Kohden, NeuroVista).  The Melbourne patients had ambulatory devices that recorded data for several months, while all the others were acquired during acute inpatient recording sessions.  There were only two centers (Kyoto, Michigan) that had amplifiers that recorded low enough frequency content (high pass filter 0.016 Hz) to allow analysis of direct current (DC, i.e. very low frequency) shifts, and so only those centers were included in the analyses that involved DC coupling. Simulated data were generated to validate the visual classification scheme. 
+
+Depending on the analysis in question, data was either highpass  filtered, median filtered, or left raw before features were extracted.
+Read Me File Set: 0k225b08s
+Referenced By: Saggio, M.L., Crisp, D., Scott, J., Karoly, P.J., Kuhlmann, L., Nakatani, M., Murai, T., Dümpelmann, M., Schulze-Bonhage, A., Ikeda, A., Cook, M., Gliske, S.V., Lin, J., Bernard, C., Jirsa, V., Stacey, W., 2020. In pre-print. Epidynamics characterize and navigate the map of seizure dynamics. bioRxiv 2020.02.08.940072. https://doi.org/10.1101/2020.02.08.940072
+Rights License: http://creativecommons.org/licenses/by-nc/4.0/
+Subject Discipline: 
+Engineering
+Science
+Health Sciences
+State: active
+Title: A taxonomy of seizure dynamotypes - Code & Data
+Total File Count: 3
+Total File Size: 315 MB
+Visibility: published
+Workflow State: deposited

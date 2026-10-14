@@ -1,0 +1,48 @@
+{
+  "Name": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata (Crisp et al., Deep Blue Data)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Dakota N. Crisp",
+    "Maria L. Saggio",
+    "Jared Scott",
+    "William C. Stacey",
+    "Mitsuyoshi Nakatani",
+    "Stephen V. Gliske",
+    "Jack Lin"
+  ],
+  "HowToAcknowledge": "Cite Crisp DN, Saggio ML, Scott J, Stacey WC, Nakatani M, Gliske SV, Lin J (2019) Epidynamics: Navigating the map of seizure dynamics - Code & Data, University of Michigan Deep Blue Data, https://doi.org/10.7302/ejhy-5h41; and Saggio et al. (2020) Epidynamics characterize and navigate the map of seizure dynamics, doi:10.1101/2020.02.08.940072.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7302/ejhy-5h41",
+    "https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142",
+    "https://doi.org/10.1101/2020.02.08.940072"
+  ],
+  "Keywords": [
+    "intracranial EEG",
+    "epilepsy",
+    "seizure dynamics",
+    "bifurcation",
+    "dynamotypes",
+    "DC shift"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.7302/ejhy-5h41",
+      "URL": "https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142",
+      "Version": "Deep Blue Data record published 2019-04-16, revised 2019-05-31 / 2019-07-15 (REVISED_Epidynamics_Code_Repository.zip)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "cv3_conv_lit156.py",
+      "Description": "Released seizure waveforms written as single-channel BrainVision float32 with the authors' seizure start/stop as events and Metadata.xlsx as participants.tsv. Code in code/."
+    }
+  ],
+  "EthicsApprovals": [
+    "All patients consented to share their data according to the local institution's review board policy (deposit methodology)."
+  ],
+  "Funding": [
+    "National Institutes of Health (NIH) AWD002118"
+  ]
+}

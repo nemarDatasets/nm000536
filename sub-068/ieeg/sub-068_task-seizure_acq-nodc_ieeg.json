@@ -1,0 +1,26 @@
+{
+  "TaskName": "seizure",
+  "TaskDescription": "Single-channel segment containing one spontaneous seizure with pre- and post-ictal baseline, selected by the authors for visual classification of onset/offset bifurcation dynamotypes.",
+  "Instructions": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": {
+    "AuthorsProcessing": {
+      "Description": "Downsampled by the authors to about 100 Hz before release (fs per seizure as released); otherwise as recorded per the deposit ('raw waveform' in the reviewer widgets). Values written unchanged."
+    }
+  },
+  "HardwareFilters": "n/a",
+  "Manufacturer": "n/a (centre-specific: XLTek, Nicolet, Natus, Nihon Kohden, NeuroVista)",
+  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGPlacementScheme": "grid or depth intracranial electrodes (deposit methodology); the channel and electrode type of each trace are not stated",
+  "ElectricalStimulation": false,
+  "SamplingFrequency": 100.0,
+  "RecordingDuration": 180.01,
+  "RecordingType": "continuous",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 0
+}
