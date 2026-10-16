@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Saggio-2020-taxonomy-10.7554/elife.55632",
-  "description": "This dataset contains single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres. It was released to support the study of seizure onset and offset bifurcations (dynamotypes) and includes seizure start and stop annotations along with patient metadata such as age, sex, onset class, onset lobes and pathology. Both DC-coupled and AC-coupled recordings are included.",
-  "methods_description": "Recordings were obtained from grid or depth intracranial electrodes using each centre's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. Seizure start and stop times were marked by the authors. DC-coupled patients have separate versions of the recording used for onset review and offset review.",
+  "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata (Saggio-2020-taxonomy-10.7554/elife.55632)",
+  "description": "This dataset contains single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres. Recordings include DC-coupled and AC-coupled versions with author-marked seizure start and stop times. Participant metadata include age, sex, onset class, onset lobes and pathology. The data support the study of seizure onset and offset bifurcations (dynamotypes) and the mapping of seizure dynamics.",
+  "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. Each seizure is stored as a single-channel BrainVision file, with seizure start and stop times as events.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,9 +35,6 @@
       "term": "seizure dynamics"
     },
     {
-      "term": "bifurcation"
-    },
-    {
       "term": "dynamotypes"
     },
     {
@@ -53,7 +50,7 @@
     {
       "identifier": "10.1101/2020.02.08.940072",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000536",
@@ -94,5 +91,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "6c392dae34084f052c8869be6095dcfb3b2fe8bffa909d54a401be8c4eca2781"
+  "source_hash": "8df9daf1b190300c105d914075f48a9c87d1d25555cff17b7426471adb7aee19"
 }
