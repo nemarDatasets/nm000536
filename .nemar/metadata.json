@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Saggio-2020-taxonomy-10.7554/elife.55632",
+  "description": "This dataset contains single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres. It was released to support the study of seizure onset and offset bifurcations (dynamotypes) and includes seizure start and stop annotations along with patient metadata such as age, sex, onset class, onset lobes and pathology. Both DC-coupled and AC-coupled recordings are included.",
+  "methods_description": "Recordings were obtained from grid or depth intracranial electrodes using each centre's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. Seizure start and stop times were marked by the authors. DC-coupled patients have separate versions of the recording used for onset review and offset review.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Dakota N. Crisp": {},
     "Maria L. Saggio": {},
@@ -12,60 +17,6 @@
     "Stephen V. Gliske": {},
     "Jack Lin": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.7302/ejhy-5h41",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1101/2020.02.08.940072",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000536",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000536",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "funding_references": [
-    {
-      "funder_name": "National Institutes of Health (NIH)",
-      "award_number": "AWD002118"
-    }
-  ],
-  "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata (Crisp et al., Deep Blue Data)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "110 MB (304 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".fig",
-    ".json",
-    ".m",
-    ".mat",
-    ".py",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".xlsx"
-  ],
-  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres across North America, Europe, Australia and Japan. The dataset supports study of seizure onset and offset bifurcations (dynamotypes) and includes author-marked seizure start/stop times along with patient metadata such as age, sex, onset class, onset lobes and pathology. DC-coupled and AC-coupled recordings are distinguished, with separate onset and offset review versions for DC-coupled patients.",
-  "methods_description": "Recordings were obtained from grid or depth intracranial electrodes using each centre's clinical equipment, with only the Kyoto and Michigan amplifiers DC-coupled. Waveforms were downsampled by the authors to 100-125 Hz and converted to single-channel BrainVision float32 files, with seizure start and stop marked by the authors as events.",
   "keywords": [
     {
       "term": "intracranial EEG"
@@ -93,5 +44,55 @@
       "term": "DC shift"
     }
   ],
-  "source_hash": "24a6093bdfcf1e721d64dd4c9d70e96ddfafd8346cdb34aea890974757797105"
+  "related_identifiers": [
+    {
+      "identifier": "10.7302/ejhy-5h41",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2020.02.08.940072",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000536",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000536",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health (NIH)",
+      "award_number": "AWD002118"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "110 MB (304 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fig",
+    ".json",
+    ".m",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx",
+    ".yml"
+  ],
+  "source_hash": "6c392dae34084f052c8869be6095dcfb3b2fe8bffa909d54a401be8c4eca2781"
 }
