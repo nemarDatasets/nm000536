@@ -13,6 +13,14 @@ amplifiers were DC-coupled.
   release does not state whether it is a grid or depth contact). DC-coupled patients have two files, the versions used for the
   onset review (`acq-dconset`, release `DC_Coupled_onsetAll`) and the offset review (`acq-dcoffset`, `DC_Coupled_offsetAll`), which are
   mostly identical; AC-coupled patients have `acq-nodc` (`noDC_All`). Unit microvolts assumed (not stated in the release).
+- Amplitude scale (added 1.0.1, 2026-10-16): values are exactly the released ones (all 171 recordings compared with the release
+  MAT files, largest difference 0.0039, float32 rounding). Five AC-coupled clips carry a large DC offset (with slow drift), so
+  their raw values are 250-950x the dataset's median |value|: sub-021 (I001_P013_D01-1, -73982), sub-022 (I001_P015_D01-1, -47900), sub-023 (I001_P034_D01-1, +31739), sub-042 (NVC1001_24_002-1, -123522), sub-044 (NVC1001_24_005-1, +48148) (median value in brackets).
+  Without the offset they are on the same scale as the other centres (robust SD after a 1 Hz high-pass 0.6-2.1x the dataset
+  median of 74), and the other 4 I001 and 7 NeuroVista clips have no offset, so this is not a per-centre unit difference.
+  One clip is the exception the other way: sub-019 (I001_P005_D01-1) is about 117x below the dataset median and
+  31x below the next-smallest recording (robust SD after high-pass 0.63); the release does not say whether it uses another unit. These recordings
+  say so in their channels.tsv description. Subtract the mean or high-pass before comparing amplitudes across recordings.
 - `events.tsv`: seizure start and stop marked by the authors (`times`).
 - `participants.tsv`: Metadata.xlsx (de-identified source code, age at admission, sex, Perucca onset class, onset lobes,
   pathology, reviewer-agreement flags), matched on the numeric id stored with each waveform. 23 waveform ids

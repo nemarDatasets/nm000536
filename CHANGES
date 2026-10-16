@@ -1,2 +1,6 @@
+1.0.1 2026-10-16
+  - README and channels.tsv (sub-019, sub-021, sub-022, sub-023, sub-042, sub-044): amplitude scale documented: DC offsets in 5 I001 / NeuroVista clips (raw values 250-950x the median, same scale once removed), sub-019 over 100x below the median (30x below the next-smallest); values unchanged (equal to the release).
+  - dataset_description.json: Version 1.0.1.
+
 1.0.0 2026-10-14
   - BIDS repackaging of Deep Blue Data doi:10.7302/ejhy-5h41 for NEMAR (convert_20261014 slice 3).
