@@ -28,3 +28,7 @@ amplifiers were DC-coupled.
   Each (recording group, id) is one patient with one seizure; subjects are numbered AC-coupled first, then DC-coupled, by id.
 - Not converted: simulated seizures (`*_noise_SteveStyle.mat`), reviewer markings, features and statistics; all are in
   `sourcedata/deepblue-ejhy-5h41/` (release zip contents, MAT text-header dates reduced to day 01; manifest with sha-256).
+
+## events.tsv column renamed (18 Oct 2026)
+
+The free-text column `description` of the 171 events.tsv files is now `event_description` (also described in the 0 events.json). MNE-BIDS reserves the name `description` for the annotation text, so `read_raw_bids` (and EEGDash) stopped with "Key 'description' is reserved and cannot be used in extras". Values and all other columns are unchanged.

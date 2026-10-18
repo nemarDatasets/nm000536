@@ -1,3 +1,8 @@
+1.0.2 2026-10-18
+  - events.tsv (171 files): column description -> event_description (+ events.json); mne_bids read_raw_bids and EEGDash raised "Key 'description' is reserved".
+  - README: section 'events.tsv column renamed'.
+  - dataset_description.json: Version 1.0.1 -> 1.0.2.
+
 1.0.1 2026-10-16
   - README and channels.tsv (sub-019, sub-021, sub-022, sub-023, sub-042, sub-044): amplitude scale documented: DC offsets in 5 I001 / NeuroVista clips (raw values 250-950x the median, same scale once removed), sub-019 over 100x below the median (30x below the next-smallest); values unchanged (equal to the release).
   - dataset_description.json: Version 1.0.1.

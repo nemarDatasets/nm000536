@@ -1,2 +1,2 @@
-onset	duration	sample	trial_type	description
+onset	duration	sample	trial_type	event_description
 39.869155	82.064378	4083	seizure	seizure start/stop marked by the authors (times columns 1-2)
