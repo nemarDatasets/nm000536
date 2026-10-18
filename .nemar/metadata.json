@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata (Saggio-2020-taxonomy-10.7554/elife.55632)",
-  "description": "This dataset contains 171 single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres. It is released for studying seizure onset and offset bifurcations, termed dynamotypes. Metadata include age, sex, onset class, onset lobes, pathology, and the authors' seizure start and stop markers. Both DC-coupled and AC-coupled recordings are included.",
-  "methods_description": "Recordings come from grid or depth intracranial electrodes using each centre's clinical equipment. Only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. They were converted to single-channel BrainVision float32 files with seizure start and stop as events.",
+  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres and released for studying seizure onset and offset bifurcations (dynamotypes). The dataset includes 171 recordings (13.72 hours), both DC-coupled and AC-coupled, with seizure start and stop annotations. Participant metadata include age, sex, onset class, onset lobes, and pathology.",
+  "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment, with only the Kyoto and Michigan amplifiers DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. Each recording is a single channel, with seizure start and stop marked by the authors. DC-coupled patients have separate versions used for the onset and offset reviews.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,5 +94,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "bdb6ada0597417dffcc99a9b916e02511a7270465bae3a3052756c43b245ed72"
+  "source_hash": "821e2d779fb1270644767c75209c41ac1a8eb5704fbbd556818787855fec79ce"
 }
