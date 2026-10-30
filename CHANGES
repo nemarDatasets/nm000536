@@ -1,3 +1,6 @@
+Unreleased (Oct 2026)
+  - README: section 'Duplicates and overlaps' (acq-dcoffset = acq-dconset in 50 of 51 patients; 30 participants also in nm000572/nm000573 by portal dataset name).
+
 1.0.2 2026-10-18
   - events.tsv (171 files): column description -> event_description (+ events.json); mne_bids read_raw_bids and EEGDash raised "Key 'description' is reserved".
   - README: section 'events.tsv column renamed'.
