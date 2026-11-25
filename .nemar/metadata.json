@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata (Saggio-2020-taxonomy-10.7554/elife.55632)",
+  "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata",
   "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres and released for studying seizure onset and offset bifurcations (dynamotypes). The dataset includes 171 recordings (13.72 hours), both DC-coupled and AC-coupled, with seizure start and stop annotations. Participant metadata include age, sex, onset class, onset lobes, and pathology.",
   "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment, with only the Kyoto and Michigan amplifiers DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. Each recording is a single channel, with seizure start and stop marked by the authors. DC-coupled patients have separate versions used for the onset and offset reviews.",
   "license": "CC-BY-NC-4.0",

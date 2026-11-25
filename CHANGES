@@ -1,3 +1,7 @@
+1.0.3 2026-11-25
+  - Removed trailing citation slug (Saggio-2020-taxonomy-10.7554/elife.55632) from dataset_description.json Name (now 'Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata') and synchronized .nemar/metadata.json title; DOI and citation fields preserved unchanged.
+  - Added value-free audit disposition of sourcedata/deepblue-ejhy-5h41/Metadata Statistics/Metadata.xlsx and simulation .fig files to README confirming zero direct participant identifiers.
+
 Unreleased (Oct 2026)
   - README: section 'Duplicates and overlaps' (acq-dcoffset = acq-dconset in 50 of 51 patients; 30 participants also in nm000572/nm000573 by portal dataset name).
 
