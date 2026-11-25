@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata",
-  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres and released for studying seizure onset and offset bifurcations (dynamotypes). The dataset includes 171 recordings (13.72 hours), both DC-coupled and AC-coupled, with seizure start and stop annotations. Participant metadata include age, sex, onset class, onset lobes, and pathology.",
-  "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment, with only the Kyoto and Michigan amplifiers DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. Each recording is a single channel, with seizure start and stop marked by the authors. DC-coupled patients have separate versions used for the onset and offset reviews.",
+  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres (Michigan, Mayo Clinic, Penn, CHOP, Melbourne, Freiburg, Kyoto). The recordings are provided with seizure start and stop markers and patient metadata (age, sex, onset class, lobes, pathology). They support the study of seizure onset and offset bifurcations, termed dynamotypes, and include both DC-coupled and AC-coupled recordings.",
+  "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment. Only the Kyoto and Michigan amplifiers were DC-coupled. Traces were downsampled by the original authors to 100-125 Hz. Seizure start and stop times were marked by the authors. The traces were converted to single-channel BrainVision float32 files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,10 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "Epilepsy",
+      "term": "Drug Resistant Epilepsy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069279"
     },
     {
       "term": "Seizures",
@@ -35,10 +36,10 @@
       "term": "seizure dynamics"
     },
     {
-      "term": "bifurcation"
+      "term": "dynamotypes"
     },
     {
-      "term": "dynamotypes"
+      "term": "bifurcation"
     },
     {
       "term": "DC shift"
@@ -94,5 +95,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "821e2d779fb1270644767c75209c41ac1a8eb5704fbbd556818787855fec79ce"
+  "source_hash": "ee7e0c30ff757da6b6560174a7f8802e49ce4f38d9ad657bf30edda7068ec59a"
 }
