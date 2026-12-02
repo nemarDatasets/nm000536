@@ -51,3 +51,16 @@ The free-text column `description` of the 171 events.tsv files is now `event_des
 ## Identifier Screen Audit (`Metadata.xlsx` and `.fig` files)
 
 The single `image-or-document-file` finding flagged by NEMAR's identifier scanner corresponds to `sourcedata/deepblue-ejhy-5h41/Metadata Statistics/Metadata.xlsx` (released by the original authors under CC BY-NC 4.0 on University of Michigan Deep Blue Data, `doi:10.7302/ejhy-5h41`). All strings and document properties of `Metadata.xlsx` were inspected (143 unique strings across 2 sheets): the `Name` column contains only anonymized centre/IEEG.org study codes (`HUP*`, `I001*`, `I003*`, `Study*`, `NVC1001*`, `FR-*`, `J*`, `UM-*`), seizure onset/offset annotations, broad anatomical lobe/pathology codes, age at admission, and sex; `docProps/core.xml` lists only dataset author Dakota Crisp. No direct participant identifiers are present. The five `.fig` files under `sourcedata/deepblue-ejhy-5h41/Epidynamics_simulations_code_training/` are MATLAB simulation parameter figures (`Amplitude_globe.fig`, `Frequency_globe.fig`, `Unfolding_r0p4.fig`, `Ampl_Equazim.fig`, `Freq_Equazim.fig`) containing no participant data.
+
+## Citation and contact
+
+Dakota N. Crisp, Maria L. Saggio, Jared Scott, William C. Stacey, Mitsuyoshi Nakatani, Stephen V. Gliske, Jack Lin. "Epidynamics: single-channel intracranial seizure recordings (Crisp et al., Deep Blue Data doi:10.7302/ejhy-5h41)". https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All patients consented to share their data according to the local institution's review board policy (deposit methodology)..
+
+## At a glance
+
+- 120 participant(s); task(s): seizure (conversion is signal-identical; details in Conversion below).

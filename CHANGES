@@ -1,3 +1,11 @@
+1.0.4 2026-12-02
+  - Enrichment: Name 'Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-25
   - Removed trailing citation slug (Saggio-2020-taxonomy-10.7554/elife.55632) from dataset_description.json Name (now 'Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata') and synchronized .nemar/metadata.json title; DOI and citation fields preserved unchanged.
   - Added value-free audit disposition of sourcedata/deepblue-ejhy-5h41/Metadata Statistics/Metadata.xlsx and simulation .fig files to README confirming zero direct participant identifiers.

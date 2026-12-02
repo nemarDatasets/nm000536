@@ -1,8 +1,8 @@
 {
-  "Name": "Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata",
+  "Name": "Epidynamics: single-channel intracranial seizure recordings (Crisp et al., Deep Blue Data doi:10.7302/ejhy-5h41)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC-BY-NC-4.0",
   "Authors": [
     "Dakota N. Crisp",
@@ -29,7 +29,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.7302/ejhy-5h41",
+      "DOI": "10.7302/ejhy-5h41",
       "URL": "https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142",
       "Version": "Deep Blue Data record published 2019-04-16, revised 2019-05-31 / 2019-07-15 (REVISED_Epidynamics_Code_Repository.zip)"
     }
