@@ -1,8 +1,8 @@
 {
-  "Name": "Epidynamics: single-channel intracranial seizure recordings (Crisp et al., Deep Blue Data doi:10.7302/ejhy-5h41)",
+  "Name": "A taxonomy of seizure dynamotypes - Code & Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "License": "CC-BY-NC-4.0",
   "Authors": [
     "Dakota N. Crisp",

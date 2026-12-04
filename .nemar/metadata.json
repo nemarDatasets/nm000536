@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Epidynamics: single-channel intracranial seizure recordings (Crisp et al., Deep Blue Data doi:10.7302/ejhy-5h41)",
-  "description": "This dataset contains single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres across North America, Europe, Australia and Japan. It was released to study seizure onset and offset bifurcations (\"dynamotypes\") and includes author-marked seizure start and stop events plus patient metadata such as age, sex, onset class and pathology. DC-coupled and AC-coupled recordings are provided as 171 BIDS-formatted recordings totalling 13.72 hours, converted from the original Deep Blue Data release.",
+  "title": "A taxonomy of seizure dynamotypes - Code & Data",
+  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, collected at seven epilepsy centres (Michigan, Mayo Clinic, Penn, CHOP, Melbourne, Freiburg, Kyoto). The recordings are provided with seizure start and stop markers and patient metadata (age, sex, onset class, lobes, pathology). They support the study of seizure onset and offset bifurcations, termed dynamotypes, and include both DC-coupled and AC-coupled recordings.",
   "methods_description": "Recordings come from grid or depth intracranial electrodes using each centre's clinical equipment; only the Kyoto and Michigan amplifiers were DC-coupled. Single-channel seizure traces were downsampled by the original authors to 100-125 Hz. Seizure start and stop were marked by the authors, and the waveforms were converted to BrainVision float32 format.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
@@ -22,9 +22,10 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "Epilepsy",
+      "term": "Drug Resistant Epilepsy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069279"
     },
     {
       "term": "Seizures",
@@ -35,10 +36,10 @@
       "term": "seizure dynamics"
     },
     {
-      "term": "bifurcation"
+      "term": "dynamotypes"
     },
     {
-      "term": "dynamotypes"
+      "term": "bifurcation"
     },
     {
       "term": "DC shift"

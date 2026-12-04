@@ -1,3 +1,10 @@
+1.0.5 2026-12-04
+  - removed 1 auxiliary document/image/debris file(s).
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-02
   - Enrichment: Name 'Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata' -> author title.
   - Enrichment: SourceDatasets DOI bare.
