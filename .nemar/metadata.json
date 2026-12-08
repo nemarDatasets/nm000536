@@ -6,6 +6,28 @@
   "methods_description": "Data were recorded from grid or depth intracranial electrodes using each centre's clinical equipment; only the Kyoto and Michigan amplifiers were DC-coupled. Seizure waveforms were downsampled by the original authors to 100-125 Hz. Each seizure is released as a single channel, with DC-coupled patients having separate onset-review and offset-review versions.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "110.2 MB (304 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fig",
+    ".json",
+    ".m",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "c2dd39c9d5229bcfcba4f01fce732d2594565b91a0cd10412fca250b0196d44e",
   "authors": {
     "Dakota N. Crisp": {},
     "Maria L. Saggio": {},
@@ -71,27 +93,5 @@
       "funder_name": "National Institutes of Health (NIH)",
       "award_number": "AWD002118"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "110 MB (304 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".fig",
-    ".json",
-    ".m",
-    ".mat",
-    ".py",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "c2dd39c9d5229bcfcba4f01fce732d2594565b91a0cd10412fca250b0196d44e"
+  ]
 }
