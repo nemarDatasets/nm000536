@@ -1,4 +1,4 @@
-# A taxonomy of seizure dynamotypes - Code & Data
+# Epidynamics: Navigating the map of seizure dynamics - Code & Data
 
 ## What this dataset is
 
@@ -44,8 +44,6 @@ The free-text column `description` of the 171 events.tsv files is now `event_des
 - Same patients in the private NEMAR copies of the IEEG Portal (ieeg.org) cohorts, matched by the portal dataset name in
   `participants.tsv` `source_id` (not compared on the signals; each trace here is one downsampled single channel of one
   seizure, so a sample-level match was not attempted):
-  - nm000573 (Penn/HUP cohort), 16 participants: sub-001 = HUP64_phaseII-1 (sub-HUP064 ses-phaseII), sub-002 = HUP65_phaseII-1 (sub-HUP065 ses-phaseII), sub-003 = HUP68_phaseII-1 (sub-HUP068 ses-phaseII), sub-004 = HUP70_phaseII-1 (sub-HUP070 ses-phaseII), sub-005 = HUP74_phaseII-1 (sub-HUP074 ses-phaseII), sub-006 = HUP75_phaseII-1 (sub-HUP075 ses-phaseII), sub-007 = HUP78_phaseII-1 (sub-HUP078 ses-phaseII), sub-008 = HUP80_phaseII-1 (sub-HUP080 ses-phaseII), sub-009 = HUP81_phaseII-1 (sub-HUP081 ses-phaseII), sub-010 = HUP82_phaseII-1 (sub-HUP082 ses-phaseII), sub-011 = HUP83_phaseII-1 (sub-HUP083 ses-phaseII), sub-012 = HUP84_phaseII-1 (sub-HUP084 ses-phaseII), sub-013 = HUP86_phaseII-1 (sub-HUP086 ses-phaseII), sub-014 = HUP87_phaseII-1 (sub-HUP087 ses-phaseII), sub-015 = HUP88_phaseII-1 (sub-HUP088 ses-phaseII), sub-016 = HUP89_phaseII-1 (sub-HUP089 ses-phaseII).
-  - nm000572 (Mayo cohort), 14 participants: sub-017 = I001_P001_D01-1 (sub-I001P001 ses-D01), sub-018 = I001_P002_D01-1 (sub-I001P002 ses-D01), sub-019 = I001_P005_D01-1 (sub-I001P005 ses-D01), sub-020 = I001_P010_D01-1 (sub-I001P010 ses-D01), sub-022 = I001_P015_D01-1 (sub-I001P015 ses-D01), sub-023 = I001_P034_D01-1 (sub-I001P034 ses-D01), sub-029 = Study 004-2-1 (sub-Study004 ses-part2), sub-030 = Study 011-1 (sub-Study011 ses-01), sub-031 = Study 017-1 (sub-Study017 ses-01), sub-032 = Study 020-1 (sub-Study020 ses-01), sub-035 = Study 026-1 (sub-Study026 ses-01), sub-037 = Study 029-1 (sub-Study029 ses-01), sub-038 = Study 036-1 (sub-Study036 ses-01), sub-039 = Study 038-1 (sub-Study038 ses-01).
   Count these participants once in cross-dataset totals.
 - Channel type: the single channel stays `MISC` (the deposit says grid or depth, not which, per patient). The
   `description` column of events.tsv was already renamed to `event_description` (Oct 2026, section above), so events.tsv
