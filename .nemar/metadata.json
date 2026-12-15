@@ -2,32 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A taxonomy of seizure dynamotypes - Code & Data",
-  "description": "A BIDS-formatted intracranial EEG collection of 120 seizures, one per patient, from seven epilepsy centres, released to support the classification of seizure onset and offset bifurcations (dynamotypes). Each recording is a single downsampled channel with author-marked seizure start and stop times, along with participant metadata such as age, sex, onset class, and pathology. The data are a BIDS conversion of the Epidynamics code and data deposit from University of Michigan Deep Blue Data.",
-  "methods_description": "Data were recorded from grid or depth intracranial electrodes using each centre's clinical equipment; only the Kyoto and Michigan amplifiers were DC-coupled. Seizure waveforms were downsampled by the original authors to 100-125 Hz. Each seizure is released as a single channel, with DC-coupled patients having separate onset-review and offset-review versions.",
+  "description": "A BIDS-formatted intracranial EEG dataset of 120 seizures, one per patient, from seven epilepsy centres, released to support the study of seizure onset and offset bifurcations (\"dynamotypes\"). Each recording is a single downsampled channel with author-marked seizure start and stop events, along with participant metadata such as age, sex, onset class, onset lobe and pathology. The data accompany the Epidynamics work on mapping and navigating seizure dynamics.",
+  "methods_description": "Data were recorded from grid or depth intracranial electrodes using each centre's clinical equipment. Only the Kyoto and Michigan amplifiers were DC-coupled. A single channel per seizure was released, downsampled by the original authors to 100-125 Hz, with seizure start and stop marked by the authors. DC-coupled patients have separate onset-review and offset-review versions of each recording.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "110.2 MB (304 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".fig",
-    ".json",
-    ".m",
-    ".mat",
-    ".py",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "c2dd39c9d5229bcfcba4f01fce732d2594565b91a0cd10412fca250b0196d44e",
   "authors": {
     "Dakota N. Crisp": {},
     "Maria L. Saggio": {},
@@ -93,5 +71,27 @@
       "funder_name": "National Institutes of Health (NIH)",
       "award_number": "AWD002118"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "110 MB (304 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fig",
+    ".json",
+    ".m",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "d3086ea15c8792e65570f59a479f19ee40431d409e1a6cae9aea80f341a8f96d"
 }
