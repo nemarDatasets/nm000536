@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "This dataset is a BIDS iEEG conversion of the Epidynamics deposit, containing 120 seizures, one per patient, recorded with grid or depth intracranial electrodes at seven epilepsy centres. Each seizure is a single-channel downsampled trace with author-marked seizure start and stop events. The data support the study of seizure onset and offset bifurcations (dynamotypes) and include participant metadata such as age, sex, onset class and pathology.",
-  "methods_description": "Intracranial EEG was recorded with each centre's clinical equipment from grid or depth electrodes; only the Kyoto and Michigan amplifiers were DC-coupled. Single-channel seizure waveforms were downsampled by the original authors to 100-125 Hz and converted to BrainVision float32 files with seizure start and stop events, leaving signal values unchanged.",
+  "description": "This dataset contains 120 single-channel intracranial EEG seizure recordings, one per patient, collected at seven epilepsy centres and released to study the bifurcations underlying seizure onset and offset (dynamotypes). Recordings come from grid or depth electrodes, with DC-coupled and AC-coupled amplifiers, and are accompanied by seizure start/stop annotations and patient metadata. The BIDS conversion preserves the released waveform values from the original Deep Blue Data deposit.",
+  "methods_description": "Seizures were recorded with each centre's clinical grid or depth intracranial electrode equipment; only the Kyoto and Michigan amplifiers were DC-coupled. Single-channel waveforms were downsampled by the original authors to 100-125 Hz, and seizure start and stop times were marked by the authors. Patients consented to data sharing under local institutional review board policy.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,7 @@
     {
       "identifier": "10.1101/2020.02.08.940072",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000536",
@@ -83,9 +83,11 @@
   "formats": [
     ".eeg",
     ".fig",
+    ".html",
     ".json",
     ".m",
     ".mat",
+    ".md",
     ".py",
     ".tsv",
     ".txt",
@@ -93,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "79eb06c6c1a6de8c5cc7e1997f8baaf01dc5126a84de066c4bc9dfa88f504e11"
+  "source_hash": "20f6c56e3e419b4ed355a5be4ff2b55125d8e1e704996fc3a42d916b5e37e8c6"
 }
