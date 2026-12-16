@@ -55,7 +55,7 @@ The prior `image-or-document-file` finding corresponded to `Metadata Statistics/
 
 ## Citation and contact
 
-Dakota N. Crisp, Maria L. Saggio, Jared Scott, William C. Stacey, Mitsuyoshi Nakatani, Stephen V. Gliske, Jack Lin. "A taxonomy of seizure dynamotypes - Code & Data". https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142. This deposit is a signal-identical BIDS conversion of that release.
+Dakota N. Crisp, Maria L. Saggio, Jared Scott, William C. Stacey, Mitsuyoshi Nakatani, Stephen V. Gliske, Jack Lin. "A taxonomy of seizure dynamotypes - Code & Data". https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -64,7 +64,7 @@ Dakota N. Crisp, Maria L. Saggio, Jared Scott, William C. Stacey, Mitsuyoshi Nak
 
 ## At a glance
 
-- 120 participant(s); task(s): seizure (conversion is signal-identical; details in Conversion below).
+- 120 participant(s); task(s): seizure (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Conversion
 
