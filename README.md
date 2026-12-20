@@ -59,7 +59,7 @@ The prior `image-or-document-file` finding corresponded to `Metadata Statistics/
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
-- `sub-001/`..`sub-120/ieeg/`: 120 subject directories containing 171 BrainVision iEEG recordings and per-file `*_ieeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `sub-001/`..`sub-120/ieeg/`: 120 subject directories containing 171 BrainVision iEEG recordings (sampled at 100, 102.4, 124.98, and 128 Hz) and per-file `*_ieeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
 - `sourcedata/deepblue-ejhy-5h41/`: 124 upstream source files (supporting release files, simulation code and figures, and checksums; `Metadata.xlsx` omitted).
 - `code/`: BIDS conversion scripts (`code/convert_epidynamics.py` and helpers) and `code/conversion_report.json`.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
