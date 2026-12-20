@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "A BIDS-formatted intracranial EEG dataset of 120 seizures, one per patient, recorded at seven epilepsy centres. It supports the study of seizure onset and offset bifurcations (\"dynamotypes\"). Each recording is a single downsampled channel (100-125 Hz) with author-marked seizure start and stop events. Participant metadata include age, sex, onset class, lobe and pathology. The data were converted from the University of Michigan Deep Blue Data release.",
-  "methods_description": "Data are from grid or depth intracranial electrodes recorded with each centre's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Data were deidentified locally and downsampled by the original authors to 100-125 Hz. The released single-channel waveforms were converted to BrainVision float32 files, with seizure start and stop times stored as events.",
+  "description": "A BIDS-formatted intracranial EEG dataset of 120 seizures, one per patient, recorded at seven epilepsy centres and released for studying seizure onset and offset bifurcations (dynamotypes). Each recording is a single downsampled channel of a seizure, with the authors' seizure start and stop markers and participant metadata such as age, sex, onset class, and pathology. DC-coupled and AC-coupled recordings are included. The dataset contains 171 recordings in total: the 51 DC-coupled patients have two versions each (onset-review and offset-review), which are byte-identical for 50 of them, so each of those seizures should be counted once.",
+  "methods_description": "Grid or depth intracranial electrode data were recorded with each centre's clinical equipment; only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to about 100-125 Hz and converted to single-channel BrainVision float32 files with seizure start and stop events.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "179ce253cb321ec4a640f84a85e179ffa4fe689e99aeacaa51bcb5ef723246a6"
+  "source_hash": "6189787a16de25935f871390b38e5a030d67fc4445376a8b2064aaabf4a53b69"
 }
