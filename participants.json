@@ -10,9 +10,6 @@
       "F": "female"
     }
   },
-  "source_id": {
-    "Description": "De-identified patient/recording code from the contributing centre (Metadata.xlsx 'Name'; e.g. HUP = Hospital of the University of Pennsylvania, I001/I003 and 'Study' = other centres' codes, NVC = NeuroVista (Melbourne), FR = Freiburg, J = Kyoto, UM = University of Michigan)"
-  },
   "source_numeric_id": {
     "Description": "Metadata.xlsx 'id' = the 'names' entry in the release .mat files"
   },

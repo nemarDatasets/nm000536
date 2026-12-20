@@ -1,7 +1,7 @@
 1.0.8	2026-12-20
 	- Renamed conversion scripts in code/ to descriptive module names and replaced absolute cluster paths with <PATH_TO_DATA> placeholders (no files deleted).
 	- Renamed README to README.md, updated EthicsApprovals with the verbatim eLife 2020 (doi:10.7554/eLife.55632) ethics statement, added Recording specifications and Directory layout sections, and verified official CC-BY-NC-4.0 LICENSE file.
-	- Normalized CHANGES headers to tab-separated semver format.
+	- Removed source_id crosswalk column from participants.tsv/participants.json, documented 124 upstream source files in README.md, and normalized CHANGES headers to tab-separated semver format.
 
 1.0.7	2026-12-16
 	- Added verbatim CC-BY-NC-4.0 LICENSE file matching dataset_description.json.

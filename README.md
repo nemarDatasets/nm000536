@@ -25,7 +25,7 @@ amplifiers were DC-coupled.
   31x below the next-smallest recording (robust SD after high-pass 0.63); the release does not say whether it uses another unit. These recordings
   say so in their channels.tsv description. Subtract the mean or high-pass before comparing amplitudes across recordings.
 - `events.tsv`: seizure start and stop marked by the authors (`times`).
-- `participants.tsv`: Metadata.xlsx (de-identified source code, age at admission, sex, Perucca onset class, onset lobes,
+- `participants.tsv`: Metadata.xlsx (age at admission, sex, Perucca onset class, onset lobes,
   pathology, reviewer-agreement flags), matched on the numeric id stored with each waveform. 23 waveform ids
   have no Metadata.xlsx row (or a row with id 0); their metadata are n/a (list in code/conversion_report.json, key unmatched).
   Each (recording group, id) is one patient with one seizure; subjects are numbered AC-coupled first, then DC-coupled, by id.
@@ -41,8 +41,7 @@ The free-text column `description` of the 171 events.tsv files is now `event_des
 - `acq-dcoffset` and `acq-dconset`: for 50 of the 51 DC-coupled patients the two recordings are byte-identical (same
   git-annex key of the `.eeg` file); only sub-104 differs. The release ships both versions (`DC_Coupled_onsetAll`,
   `DC_Coupled_offsetAll`); they are kept, but count each of these 50 seizures once (use `acq-dconset`).
-- Same patients in the private NEMAR copies of the IEEG Portal (ieeg.org) cohorts, matched by the portal dataset name in
-  `participants.tsv` `source_id` (not compared on the signals; each trace here is one downsampled single channel of one
+- Same patients in the private NEMAR copies of the IEEG Portal (ieeg.org) cohorts, from overlapping contributing epilepsy centers (not compared on the signals; each trace here is one downsampled single channel of one
   seizure, so a sample-level match was not attempted):
   Count these participants once in cross-dataset totals.
 - Channel type: the single channel stays `MISC` (the deposit says grid or depth, not which, per patient). The
@@ -61,7 +60,7 @@ The prior `image-or-document-file` finding corresponded to `Metadata Statistics/
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
 - `sub-001/`..`sub-120/ieeg/`: 120 subject directories containing 171 BrainVision iEEG recordings and per-file `*_ieeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
-- `sourcedata/deepblue-ejhy-5h41/`: upstream release supporting files and checksums (excluding `Metadata.xlsx`).
+- `sourcedata/deepblue-ejhy-5h41/`: 124 upstream source files (supporting release files, simulation code and figures, and checksums; `Metadata.xlsx` omitted).
 - `code/`: BIDS conversion scripts (`code/convert_epidynamics.py` and helpers) and `code/conversion_report.json`.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 
