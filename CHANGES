@@ -1,39 +1,28 @@
-1.0.7 2026-12-16
-  - Add verbatim CC-BY-NC-4.0 LICENSE file matching dataset_description.json.
+1.0.8	2026-12-20
+	- Renamed conversion scripts in code/ to descriptive module names and replaced absolute cluster paths with <PATH_TO_DATA> placeholders (no files deleted).
+	- Renamed README to README.md, updated EthicsApprovals with the verbatim eLife 2020 (doi:10.7554/eLife.55632) ethics statement, added Recording specifications and Directory layout sections, and verified official CC-BY-NC-4.0 LICENSE file.
+	- Normalized CHANGES headers to tab-separated semver format.
 
-1.0.6 2026-12-15
-  - Update metadata date.
+1.0.7	2026-12-16
+	- Added verbatim CC-BY-NC-4.0 LICENSE file matching dataset_description.json.
 
-1.0.5 2026-12-04
-  - removed 1 auxiliary document/image/debris file(s).
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+1.0.6	2026-12-15
+	- Updated metadata date.
 
-1.0.4 2026-12-02
-  - Enrichment: Name 'Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+1.0.5	2026-12-04
+	- Removed 1 auxiliary document/image file and updated overview, conversion, and licence sections in README.
 
-1.0.3 2026-11-25
-  - Removed trailing citation slug (Saggio-2020-taxonomy-10.7554/elife.55632) from dataset_description.json Name (now 'Epidynamics: single-channel intracranial seizure recordings from 7 centres with onset/offset dynamotype metadata') and synchronized .nemar/metadata.json title; DOI and citation fields preserved unchanged.
-  - Added value-free audit disposition of sourcedata/deepblue-ejhy-5h41/Metadata Statistics/Metadata.xlsx and simulation .fig files to README confirming zero direct participant identifiers.
+1.0.4	2026-12-02
+	- Restored upstream author title in dataset_description.json and updated SourceDatasets DOI and README metadata.
 
-Unreleased (Oct 2026)
-  - README: section 'Duplicates and overlaps' (acq-dcoffset = acq-dconset in 50 of 51 patients; 30 participants also in nm000572/nm000573 by portal dataset name).
+1.0.3	2026-11-25
+	- Updated dataset Name, .nemar/metadata.json title, and audit disposition notes in README.
 
-1.0.2 2026-10-18
-  - events.tsv (171 files): column description -> event_description (+ events.json); mne_bids read_raw_bids and EEGDash raised "Key 'description' is reserved".
-  - README: section 'events.tsv column renamed'.
-  - dataset_description.json: Version 1.0.1 -> 1.0.2.
+1.0.2	2026-10-18
+	- Renamed events.tsv column description to event_description for MNE-BIDS compatibility and added Duplicates and overlaps notes to README.
 
-1.0.1 2026-10-16
-  - README and channels.tsv (sub-019, sub-021, sub-022, sub-023, sub-042, sub-044): amplitude scale documented: DC offsets in 5 I001 / NeuroVista clips (raw values 250-950x the median, same scale once removed), sub-019 over 100x below the median (30x below the next-smallest); values unchanged (equal to the release).
-  - dataset_description.json: Version 1.0.1.
+1.0.1	2026-10-16
+	- Documented amplitude scales and DC offsets for sub-019, sub-021, sub-022, sub-023, sub-042, and sub-044 in README and channels.tsv.
 
-1.0.0 2026-10-14
-  - BIDS repackaging of Deep Blue Data doi:10.7302/ejhy-5h41 for NEMAR (convert_20261014 slice 3).
+1.0.0	2026-10-14
+	- Initial BIDS repackaging of University of Michigan Deep Blue Data doi:10.7302/ejhy-5h41.

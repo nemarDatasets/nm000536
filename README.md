@@ -34,7 +34,7 @@ amplifiers were DC-coupled.
 
 ## events.tsv column renamed (18 Oct 2026)
 
-The free-text column `description` of the 171 events.tsv files is now `event_description` (also described in the 0 events.json). MNE-BIDS reserves the name `description` for the annotation text, so `read_raw_bids` (and EEGDash) stopped with "Key 'description' is reserved and cannot be used in extras". Values and all other columns are unchanged.
+The free-text column `description` of the 171 events.tsv files is now `event_description` . MNE-BIDS reserves the name `description` for the annotation text, so `read_raw_bids` (and EEGDash) stopped with "Key 'description' is reserved and cannot be used in extras". Values and all other columns are unchanged.
 
 ## Duplicates and overlaps (Oct 2026)
 
@@ -53,19 +53,21 @@ The free-text column `description` of the 171 events.tsv files is now `event_des
 
 The prior `image-or-document-file` finding corresponded to `Metadata Statistics/Metadata.xlsx` (now omitted from this public deposit; released by the original authors under CC BY-NC 4.0 on University of Michigan Deep Blue Data, `doi:10.7302/ejhy-5h41`). All strings and document properties of `Metadata.xlsx` were inspected (143 unique strings across 2 sheets): the `Name` column contains only anonymized centre/IEEG.org study codes (`HUP*`, `I001*`, `I003*`, `Study*`, `NVC1001*`, `FR-*`, `J*`, `UM-*`), seizure onset/offset annotations, broad anatomical lobe/pathology codes, age at admission, and sex; `docProps/core.xml` lists only dataset author Dakota Crisp. No direct participant identifiers are present. The five `.fig` files under `sourcedata/deepblue-ejhy-5h41/Epidynamics_simulations_code_training/` are MATLAB simulation parameter figures (`Amplitude_globe.fig`, `Frequency_globe.fig`, `Unfolding_r0p4.fig`, `Ampl_Equazim.fig`, `Freq_Equazim.fig`) containing no participant data.
 
-## Citation and contact
+## Recording specifications
+- **Modality / datatype:** intracranial EEG (`ieeg`, BrainVision `.vhdr`/`.eeg`/`.vmrk` float32).
+- **Subjects & recordings:** 120 participants (`sub-001`..`sub-120`), 171 recordings (`13.72` hours total; 1 channel per recording typed `MISC`, sampling rates 100–125 Hz, primarily 102.4 Hz).
+- **Task & events:** `task-seizure`, with per-recording `*_events.tsv` marking seizure onset and offset times.
 
-Dakota N. Crisp, Maria L. Saggio, Jared Scott, William C. Stacey, Mitsuyoshi Nakatani, Stephen V. Gliske, Jack Lin. "A taxonomy of seizure dynamotypes - Code & Data". https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142. This deposit is a converted from upstream recordings BIDS conversion of that release.
+## Directory layout
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
+- `sub-001/`..`sub-120/ieeg/`: 120 subject directories containing 171 BrainVision iEEG recordings and per-file `*_ieeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `sourcedata/deepblue-ejhy-5h41/`: upstream release supporting files and checksums (excluding `Metadata.xlsx`).
+- `code/`: BIDS conversion scripts (`code/convert_epidynamics.py` and helpers) and `code/conversion_report.json`.
+- `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 
-## Licence and ethics status (2026-12-02)
+## Ethics and licence
+- **Licence:** `CC-BY-NC-4.0` (matching University of Michigan Deep Blue Data `doi:10.7302/ejhy-5h41`; full legal text in `LICENSE`).
+- **Ethics:** Data from the seven epilepsy centers were all collected with each institution's clinical EEG equipment and deidentified locally prior to data sharing. All patients consented to have their data saved, deidentified, and shared, as approved by each local institution's review board policy (Saggio et al., 2020, *eLife*, https://doi.org/10.7554/eLife.55632).
 
-- Licence recorded for this deposit: CC-BY-NC-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: All patients consented to share their data according to the local institution's review board policy (deposit methodology)..
-
-## At a glance
-
-- 120 participant(s); task(s): seizure (conversion is converted from upstream recordings; details in Conversion below).
-
-## Conversion
-
-Converted to BIDS iEEG (`DatasetType`: `raw`) using cv3_conv_lit156.py without altering the underlying signal values. Sidecar sampling frequency: 102.4 Hz.
+## Citation
+Cite Crisp DN, Saggio ML, Scott J, Stacey WC, Nakatani M, Gliske SV, Lin J (2019), *Epidynamics: Navigating the map of seizure dynamics - Code & Data*, University of Michigan Deep Blue Data (https://doi.org/10.7302/ejhy-5h41), and Saggio ML et al. (2020), *A taxonomy of seizure dynamotypes*, *eLife* 9:e55632 (https://doi.org/10.7554/eLife.55632).

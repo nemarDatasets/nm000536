@@ -1,10 +1,10 @@
-"""convert_20261014 slice 3 (cv3) shared helpers, run inside Voyager Jobs. Thin layer over o5c_A1_common (write_epochs,
+"""BIDS conversion shared helpers, run in Python 3. Thin layer over dataset_helpers (write_epochs,
 write_run, finalize_common, copy_sourcedata, ...): repository metadata fetchers (Zenodo / OSF APIs) and output paths
 work/<src-id>/{bids,reports}."""
 import json, os, shutil, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from o5c_A1_common import *  # noqa: F401,F403
-from o5c_A1_common import write_epochs, events_json, h5str, h5cellstr, wtsv, wjson, finalize_common, copy_sourcedata, sha256_file, write_run, mat_strings, flag_strings, CH_COLS, R, OPEN500  # noqa: F401
+from dataset_helpers import *  # noqa: F401,F403
+from dataset_helpers import write_epochs, events_json, h5str, h5cellstr, wtsv, wjson, finalize_common, copy_sourcedata, sha256_file, write_run, mat_strings, flag_strings, CH_COLS, R, OPEN500  # noqa: F401
 
 H = os.path.dirname(os.path.abspath(__file__))
 
@@ -77,7 +77,7 @@ def licence(lid, title=None):
 
 def copy_code(OUT, files):
     os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-    for fn in files + ["cv3_common.py", "o5c_A1_common.py", "b3w10_common.py", "b3w3_common.py"]:
+    for fn in files + ["conversion_helpers.py", "dataset_helpers.py", "bids_io_helpers.py", "brainvision_helpers.py"]:
         shutil.copy(os.path.join(H, os.path.basename(fn)), os.path.join(OUT, "code", os.path.basename(fn)))
 
 

@@ -1,14 +1,14 @@
-"""Shared helpers for o5c lane A1 (OSF records) conversions, run inside Voyager Jobs. Builds on b3w10_common / b3w3_common.
+"""Shared helpers for BIDS conversions, run in Python 3. Builds on bids_io_helpers / brainvision_helpers.
 write_epochs(): FieldTrip-like trial cells (list of (samples x channels) arrays) -> one BrainVision file, trials back-to-back,
 one 'New Segment' marker per trial, events.tsv rows with the trial's position in the file + the authors' trial fields.
 h5str(): read a MATLAB char array from an HDF5 (v7.3) file. finalize_common(): dataset_description/README/CHANGES/.bidsignore."""
 import json, os, sys, time
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from b3w10_common import write_run, wtsv, wjson, sha256_file, mat_strings, flag_strings, CH_COLS  # noqa: F401
-from b3w3_common import write_vhdr, scrub_mat_header, ym01, add_electrodes_na  # noqa: F401
+from bids_io_helpers import write_run, wtsv, wjson, sha256_file, mat_strings, flag_strings, CH_COLS  # noqa: F401
+from brainvision_helpers import write_vhdr, scrub_mat_header, ym01, add_electrodes_na  # noqa: F401
 
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
+R = os.environ.get("R", "<PATH_TO_DATA>")
 OPEN500 = os.path.join(R, "work", "open500")
 
 
@@ -114,7 +114,7 @@ def copy_code(OUT, files):
     import shutil
     os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
     H = os.path.dirname(os.path.abspath(__file__))
-    for fn in files + ["o5c_A1_common.py", "b3w10_common.py", "b3w3_common.py"]:
+    for fn in files + ["dataset_helpers.py", "bids_io_helpers.py", "brainvision_helpers.py"]:
         shutil.copy(os.path.join(H, os.path.basename(fn)), os.path.join(OUT, "code", os.path.basename(fn)))
 
 

@@ -2,7 +2,7 @@
   "Name": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "License": "CC-BY-NC-4.0",
   "Authors": [
     "Dakota N. Crisp",
@@ -17,7 +17,8 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.7302/ejhy-5h41",
     "https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142",
-    "https://doi.org/10.1101/2020.02.08.940072"
+    "https://doi.org/10.1101/2020.02.08.940072",
+    "https://doi.org/10.7554/eLife.55632"
   ],
   "Keywords": [
     "intracranial EEG",
@@ -36,12 +37,12 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "cv3_conv_lit156.py",
+      "Name": "convert_epidynamics.py",
       "Description": "Released seizure waveforms written as single-channel BrainVision float32 with the authors' seizure start/stop as events and Metadata.xlsx as participants.tsv. Code in code/."
     }
   ],
   "EthicsApprovals": [
-    "All patients consented to share their data according to the local institution's review board policy (deposit methodology)."
+    "Data from the seven epilepsy centers were all collected with each institution's clinical EEG equipment and deidentified locally prior to data sharing. All patients consented to have their data saved, deidentified, and shared, as approved by each local institution's review board policy (Saggio et al., 2020, eLife, doi:10.7554/eLife.55632)."
   ],
   "Funding": [
     "National Institutes of Health (NIH) AWD002118"

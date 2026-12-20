@@ -4,11 +4,11 @@ Source (REVISED zip): Data Analysis/Data/{DC_Coupled_onsetAll,DC_Coupled_offsetA
 times = [seizure start s, seizure stop s, id], waveforms = one single-channel trace per seizure, ~100 Hz) and
 Metadata Statistics/Metadata.xlsx (per patient: Name (de-identified source code), Perucca class, seizure-onset locations,
 pathology, age at admission, sex, id, No DC / DC flags). Deposit methodology: grid or depth intracranial electrodes from
-seven centres. Simulated seizures (*_noise_*) are not converted. Usage: python cv3_conv_lit156.py"""
+seven centres. Simulated seizures (*_noise_*) are not converted. Usage: python convert_epidynamics.py"""
 import glob, json, os, re, sys
 import numpy as np, scipy.io as sio, openpyxl
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from cv3_common import *  # noqa
+from conversion_helpers import *  # noqa
 
 SID = "src-literature-156"; DOI = "10.7302/ejhy-5h41"; URL = "https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142"
 SRC, OUT, REP = paths(SID); fresh(OUT)
@@ -64,7 +64,7 @@ for grp, acq, fn in SETS:
         ch_extra = [{"group": "n/a", "description": "the single intracranial channel released for this seizure (grid or depth electrode; type and contact not stated in the release)"}]
         r = write_run(D, stem, x, float(fs), ["iEEG"], ["uV"], ["MISC"], sc, ch_extra=ch_extra,
                       markers=[("Comment", "seizure_start", int(round(start * fs)), max(1, int(round((stop - start) * fs))))],
-                      comment=f"cv3_conv_lit156.py: {fn} entry {j + 1} (id {pid})")
+                      comment=f"convert_epidynamics.py: {fn} entry {j + 1} (id {pid})")
         wtsv(os.path.join(D, stem + "_events.tsv"), ["onset", "duration", "sample", "trial_type", "description"], ev)
         r.update(sub=sub, acq=acq, id=pid, source_id=str(mm.get("Name") or "n/a").strip(), fs=float(fs))
         report["recordings"].append(r)
@@ -110,7 +110,7 @@ finalize_common(OUT,
     howto=f"Cite Crisp DN, Saggio ML, Scott J, Stacey WC, Nakatani M, Gliske SV, Lin J (2019) Epidynamics: Navigating the map of seizure dynamics - Code & Data, University of Michigan Deep Blue Data, https://doi.org/{DOI}; and Saggio et al. (2020) Epidynamics characterize and navigate the map of seizure dynamics, doi:10.1101/2020.02.08.940072.",
     keywords=["intracranial EEG", "epilepsy", "seizure dynamics", "bifurcation", "dynamotypes", "DC shift"],
     source=[{"DOI": f"doi:{DOI}", "URL": URL, "Version": "Deep Blue Data record published 2019-04-16, revised 2019-05-31 / 2019-07-15 (REVISED_Epidynamics_Code_Repository.zip)"}],
-    generated_by=[{"Name": "cv3_conv_lit156.py", "Description": "Released seizure waveforms written as single-channel BrainVision float32 with the authors' seizure start/stop as events and Metadata.xlsx as participants.tsv. Code in code/."}],
+    generated_by=[{"Name": "convert_epidynamics.py", "Description": "Released seizure waveforms written as single-channel BrainVision float32 with the authors' seizure start/stop as events and Metadata.xlsx as participants.tsv. Code in code/."}],
     funding=["National Institutes of Health (NIH) AWD002118"],
     ethics=["All patients consented to share their data according to the local institution's review board policy (deposit methodology)."],
     readme=f"""# Epidynamics: single-channel intracranial seizure recordings (Crisp et al., Deep Blue Data doi:{DOI})
