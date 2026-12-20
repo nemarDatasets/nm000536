@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "This dataset provides single-channel intracranial EEG traces of 120 seizures, one per patient, collected at seven epilepsy centres. It was released to study seizure onset and offset bifurcations, termed dynamotypes. Recordings were downsampled to 100-125 Hz and include author-marked seizure start and stop events. Patient metadata covers age, sex, onset class, onset lobe, and pathology. The dataset is a BIDS conversion of the University of Michigan Deep Blue Data deposit.",
-  "methods_description": "Data are from grid or depth intracranial electrodes recorded with each centre's clinical equipment. Only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to 100-125 Hz. The seizure start and stop times were marked by the authors. The data were converted to BIDS as single-channel BrainVision float32 files.",
+  "description": "A BIDS-formatted intracranial EEG dataset of 120 seizures, one per patient, recorded at seven epilepsy centres. It supports the study of seizure onset and offset bifurcations (\"dynamotypes\"). Each recording is a single downsampled channel (100-125 Hz) with author-marked seizure start and stop events. Participant metadata include age, sex, onset class, lobe and pathology. The data were converted from the University of Michigan Deep Blue Data release.",
+  "methods_description": "Data are from grid or depth intracranial electrodes recorded with each centre's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Data were deidentified locally and downsampled by the original authors to 100-125 Hz. The released single-channel waveforms were converted to BrainVision float32 files, with seizure start and stop times stored as events.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "731ae958d7a471bd09e2d3a7d4768c9b9354dbc248a0550db9f63eccbd0891a1"
+  "source_hash": "179ce253cb321ec4a640f84a85e179ffa4fe689e99aeacaa51bcb5ef723246a6"
 }
