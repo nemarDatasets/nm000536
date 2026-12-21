@@ -41,7 +41,7 @@ The free-text column `description` of the 171 events.tsv files is now `event_des
 - `acq-dcoffset` and `acq-dconset`: for 50 of the 51 DC-coupled patients the two recordings are byte-identical (same
   git-annex key of the `.eeg` file); only sub-104 differs. The release ships both versions (`DC_Coupled_onsetAll`,
   `DC_Coupled_offsetAll`); they are kept, but count each of these 50 seizures once (use `acq-dconset`).
-- Same patients in the private NEMAR copies of the IEEG Portal (ieeg.org) cohorts, from overlapping contributing epilepsy centers (not compared on the signals; each trace here is one downsampled single channel of one
+- Same patients in the NEMAR copies of the IEEG Portal (ieeg.org) cohorts, from overlapping contributing epilepsy centers (not compared on the signals; each trace here is one downsampled single channel of one
   seizure, so a sample-level match was not attempted):
   Count these participants once in cross-dataset totals.
 - Channel type: the single channel stays `MISC` (the deposit says grid or depth, not which, per patient). The
