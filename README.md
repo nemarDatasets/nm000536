@@ -1,5 +1,7 @@
 # Epidynamics: Navigating the map of seizure dynamics - Code & Data
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (raw) iEEG dataset: A taxonomy of seizure dynamotypes - Code & Data. This deposit contains 120 participant(s); 171 iEEG recording(s); task(s): seizure. Source record: https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142.
