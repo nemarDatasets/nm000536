@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "An intracranial EEG dataset of 120 seizures, one per patient, collected at seven epilepsy centers and released to study seizure onset and offset bifurcations (\"dynamotypes\"). Each recording is a single downsampled channel (100-128 Hz) with seizure start and stop times marked by the authors. Patient metadata include age, sex, onset class, onset lobe, and pathology. Both DC-coupled and AC-coupled recordings are included. This BIDS conversion is derived from the University of Michigan Deep Blue Data deposit.",
-  "methods_description": "Data are from grid or depth intracranial electrodes recorded with each center's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Recordings were deidentified locally and downsampled by the original authors to 100-128 Hz. Seizure start and stop times were marked by the authors.",
+  "description": "A BIDS derivative of downsampled, single-channel intracranial EEG seizure recordings from 120 epilepsy patients across seven centres, with one seizure per patient. It comprises 171 BrainVision recordings, including AC-coupled recordings and DC-coupled onset and offset reviews, with seizure events and selected clinical attributes. The data support the study of seizure dynamics and the classification of seizure dynamotypes.",
+  "methods_description": "Grid or depth intracranial EEG was acquired above 200 Hz at seven centres using XLTek, Nicolet, Natus, Nihon Kohden or NeuroVista systems. Kyoto and Michigan contributed the DC-coupled recordings. The authors' downsampled single-channel segments (100-128 Hz) were converted to BrainVision float32 format, with seizure onset and duration events and selected clinical fields.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,9 +42,6 @@
       "term": "seizure dynamics"
     },
     {
-      "term": "bifurcation"
-    },
-    {
       "term": "dynamotypes"
     },
     {
@@ -60,7 +57,7 @@
     {
       "identifier": "10.1101/2020.02.08.940072",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000536",
@@ -103,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ab000b5c7a5bf2175b83aac6ca910a201c597327fe263a72318933edcede3137"
+  "source_hash": "222f1b50e823d9da8f6fa357233d2b256013d7ed05aa60469fd8a647fcc70b0c"
 }
