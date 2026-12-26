@@ -1,5 +1,5 @@
 {
-  "Name": "Epidynamics: Navigating the map of seizure dynamics - Single-channel intracranial EEG recordings of spontaneous seizures in patients with epilepsy",
+  "Name": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "Version": "1.0.13",
