@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "A BIDS derivative of downsampled, single-channel intracranial EEG seizure recordings from 120 epilepsy patients across seven centres, with one seizure per patient. It comprises 171 BrainVision recordings, including AC-coupled recordings and DC-coupled onset and offset reviews, with seizure events and selected clinical attributes. The data support the study of seizure dynamics and the classification of seizure dynamotypes.",
-  "methods_description": "Grid or depth intracranial EEG was acquired above 200 Hz at seven centres using XLTek, Nicolet, Natus, Nihon Kohden or NeuroVista systems. Kyoto and Michigan contributed the DC-coupled recordings. The authors' downsampled single-channel segments (100-128 Hz) were converted to BrainVision float32 format, with seizure onset and duration events and selected clinical fields.",
+  "description": "A BIDS derivative of downsampled, single-channel intracranial EEG seizure recordings from 120 epilepsy patients across seven centres, with one seizure per patient. The 171 BrainVision recordings include AC-coupled recordings and DC-coupled recordings reviewed for onset and offset, with seizure events and selected clinical attributes. The data support study of seizure dynamics and dynamotype classification.",
+  "methods_description": "Grid or depth intracranial EEG was acquired above 200 Hz at seven centres using XLTek, Nicolet, Natus, Nihon Kohden or NeuroVista equipment. The authors' downsampled single-channel seizure segments (100-128 Hz) were converted to BrainVision float32 with seizure onset and duration events. Kyoto and Michigan contributed the DC-coupled recordings.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -100,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "222f1b50e823d9da8f6fa357233d2b256013d7ed05aa60469fd8a647fcc70b0c"
+  "source_hash": "3888748f3e0d532b56ad9a01f455fcbfa573b4d68e83a1ebaa0f3889808c6b29"
 }
