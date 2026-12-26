@@ -14,7 +14,7 @@ amplifiers were DC-coupled.
 
 ## Content (171 recordings, 13.72 h; single-channel subset from REVISED_Epidynamics_Code_Repository.zip)
 - `sub-NNN/ieeg/sub-NNN_task-seizure_acq-<dconset|dcoffset|nodc>_ieeg.*`: the single-channel trace of the seizure as released
-  (`waveforms`, sampling rate `fs` = 100-125 Hz after the authors' downsampling), one channel named `iEEG` (type MISC because the
+  (`waveforms`, sampling rate `fs` = 100-128 Hz after the authors' downsampling), one channel named `iEEG` (type MISC because the
   release does not state whether it is a grid or depth contact). DC-coupled patients have two files, the versions used for the
   onset review (`acq-dconset`, release `DC_Coupled_onsetAll`) and the offset review (`acq-dcoffset`, `DC_Coupled_offsetAll`), which are
   mostly identical; AC-coupled patients have `acq-nodc` (`noDC_All`). Unit microvolts assumed (not stated in the release).
@@ -56,13 +56,12 @@ The prior `image-or-document-file` finding corresponded to `Metadata Statistics/
 
 ## Recording specifications
 - **Modality / datatype:** intracranial EEG (`ieeg`, BrainVision `.vhdr`/`.eeg`/`.vmrk` float32).
-- **Subjects & recordings:** 120 participants (`sub-001`..`sub-120`), 171 recordings (`13.72` hours total; 1 channel per recording typed `MISC`, sampling rates 100–125 Hz, primarily 102.4 Hz).
+- **Subjects & recordings:** 120 participants (`sub-001`..`sub-120`), 171 recordings (`13.72` hours total; 1 channel per recording typed `MISC`, sampling rates 100–128 Hz, primarily 102.4 Hz).
 - **Task & events:** `task-seizure`, with per-recording `*_events.tsv` marking seizure onset and offset times.
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
 - `sub-001/`..`sub-120/ieeg/`: 120 subject directories containing 171 BrainVision iEEG recordings (sampled at 100, 102.4, 124.98, and 128 Hz) and per-file `*_ieeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
-- `the upstream DeepBlue deposit (ejhy-5h41)/`: 124 upstream source files (supporting release files, simulation code and figures, and checksums; `Metadata.xlsx` omitted).
 - `code/`: BIDS conversion scripts (`code/convert_epidynamics.py` and helpers) and `code/conversion_report.json`.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 

@@ -1,3 +1,6 @@
+1.0.10	2026-12-26
+	- Removed remaining references to the removed 124 upstream source files in README.md and corrected the stated sampling rate range to 100-128 Hz.
+
 1.0.9	2026-12-26
 	- Removed dangling sourcedata/deepblue-ejhy-5h41 path references from README.
 
