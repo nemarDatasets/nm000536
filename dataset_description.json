@@ -1,5 +1,5 @@
 {
-  "Name": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
+  "Name": "Epidynamics: Navigating the map of seizure dynamics - Single-channel intracranial EEG recordings of spontaneous seizures in patients with epilepsy",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "Version": "1.0.13",
@@ -38,7 +38,7 @@
   "GeneratedBy": [
     {
       "Name": "convert_epidynamics.py",
-      "Description": "Converted the authors’ downsampled single-channel seizure segments to BrainVision float32 with seizure events and selected clinical attributes."
+      "Description": "Converted the authors\u2019 downsampled single-channel seizure segments to BrainVision float32 with seizure events and selected clinical attributes."
     }
   ],
   "EthicsApprovals": [

@@ -1,4 +1,4 @@
-# Epidynamics: Navigating the map of seizure dynamics - Code & Data
+# Epidynamics: Navigating the map of seizure dynamics - Single-channel intracranial EEG recordings of spontaneous seizures in patients with epilepsy
 
 This BIDS derivative contains downsampled, single-channel intracranial EEG from seven epilepsy centres. Each of the 120 patients contributed one seizure. The 171 BrainVision recordings span 13.7232 hours when both review versions of DC-coupled seizures are counted.
 
