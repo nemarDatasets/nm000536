@@ -32,7 +32,7 @@ amplifiers were DC-coupled.
   have no Metadata.xlsx row (or a row with id 0); their metadata are n/a (list in code/conversion_report.json, key unmatched).
   Each (recording group, id) is one patient with one seizure; subjects are numbered AC-coupled first, then DC-coupled, by id.
 - Not converted: simulated seizures (`*_noise_SteveStyle.mat`), reviewer markings, features and statistics; all are in
-  `sourcedata/deepblue-ejhy-5h41/` (release zip contents, MAT text-header dates reduced to day 01; manifest with sha-256).
+  `the upstream DeepBlue deposit (ejhy-5h41)/` (release zip contents, MAT text-header dates reduced to day 01; manifest with sha-256).
 
 ## events.tsv column renamed (18 Oct 2026)
 
@@ -52,7 +52,7 @@ The free-text column `description` of the 171 events.tsv files is now `event_des
 
 ## Identifier Screen Audit (`Metadata.xlsx` and `.fig` files)
 
-The prior `image-or-document-file` finding corresponded to `Metadata Statistics/Metadata.xlsx` (now omitted from this public deposit; released by the original authors under CC BY-NC 4.0 on University of Michigan Deep Blue Data, `doi:10.7302/ejhy-5h41`). All strings and document properties of `Metadata.xlsx` were inspected (143 unique strings across 2 sheets): the `Name` column contains only anonymized centre/IEEG.org study codes (`HUP*`, `I001*`, `I003*`, `Study*`, `NVC1001*`, `FR-*`, `J*`, `UM-*`), seizure onset/offset annotations, broad anatomical lobe/pathology codes, age at admission, and sex; `docProps/core.xml` lists only dataset author Dakota Crisp. No direct participant identifiers are present. The five `.fig` files under `sourcedata/deepblue-ejhy-5h41/Epidynamics_simulations_code_training/` are MATLAB simulation parameter figures (`Amplitude_globe.fig`, `Frequency_globe.fig`, `Unfolding_r0p4.fig`, `Ampl_Equazim.fig`, `Freq_Equazim.fig`) containing no participant data.
+The prior `image-or-document-file` finding corresponded to `Metadata Statistics/Metadata.xlsx` (now omitted from this public deposit; released by the original authors under CC BY-NC 4.0 on University of Michigan Deep Blue Data, `doi:10.7302/ejhy-5h41`). All strings and document properties of `Metadata.xlsx` were inspected (143 unique strings across 2 sheets): the `Name` column contains only anonymized centre/IEEG.org study codes (`HUP*`, `I001*`, `I003*`, `Study*`, `NVC1001*`, `FR-*`, `J*`, `UM-*`), seizure onset/offset annotations, broad anatomical lobe/pathology codes, age at admission, and sex; `docProps/core.xml` lists only dataset author Dakota Crisp. No direct participant identifiers are present. The five `.fig` files under `upstream Epidynamics_simulations_code_training/` are MATLAB simulation parameter figures (`Amplitude_globe.fig`, `Frequency_globe.fig`, `Unfolding_r0p4.fig`, `Ampl_Equazim.fig`, `Freq_Equazim.fig`) containing no participant data.
 
 ## Recording specifications
 - **Modality / datatype:** intracranial EEG (`ieeg`, BrainVision `.vhdr`/`.eeg`/`.vmrk` float32).
@@ -62,7 +62,7 @@ The prior `image-or-document-file` finding corresponded to `Metadata Statistics/
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
 - `sub-001/`..`sub-120/ieeg/`: 120 subject directories containing 171 BrainVision iEEG recordings (sampled at 100, 102.4, 124.98, and 128 Hz) and per-file `*_ieeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
-- `sourcedata/deepblue-ejhy-5h41/`: 124 upstream source files (supporting release files, simulation code and figures, and checksums; `Metadata.xlsx` omitted).
+- `the upstream DeepBlue deposit (ejhy-5h41)/`: 124 upstream source files (supporting release files, simulation code and figures, and checksums; `Metadata.xlsx` omitted).
 - `code/`: BIDS conversion scripts (`code/convert_epidynamics.py` and helpers) and `code/conversion_report.json`.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 
