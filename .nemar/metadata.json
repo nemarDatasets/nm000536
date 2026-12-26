@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "Intracranial EEG recordings of 120 seizures, one per patient, from seven epilepsy centres, released to study the bifurcations underlying seizure onset and offset (\"dynamotypes\"). The BIDS conversion provides a single-channel downsampled trace per seizure, with author-marked seizure start and stop events and participant metadata such as age, sex, onset class, lobe and pathology. Both DC-coupled and AC-coupled recordings are included.",
-  "methods_description": "Grid or depth intracranial electrode data were recorded with each centre's clinical equipment and deidentified locally; only the Kyoto and Michigan amplifiers were DC-coupled. The released single-channel waveforms were downsampled by the authors to 100-128 Hz. Seizure start and stop times were marked by the authors.",
+  "description": "An intracranial EEG dataset of 120 seizures, one per patient, collected at seven epilepsy centers and released to study seizure onset and offset bifurcations (\"dynamotypes\"). Each recording is a single downsampled channel (100-128 Hz) with seizure start and stop times marked by the authors. Patient metadata include age, sex, onset class, onset lobe, and pathology. Both DC-coupled and AC-coupled recordings are included. This BIDS conversion is derived from the University of Michigan Deep Blue Data deposit.",
+  "methods_description": "Data are from grid or depth intracranial electrodes recorded with each center's clinical equipment, and only the Kyoto and Michigan amplifiers were DC-coupled. Recordings were deidentified locally and downsampled by the original authors to 100-128 Hz. Seizure start and stop times were marked by the authors.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "027fcabd7fd69d7c026710de315a0ad0ced7e34d778516f5f3ce4c80aca1b3e0"
+  "source_hash": "ab000b5c7a5bf2175b83aac6ca910a201c597327fe263a72318933edcede3137"
 }
