@@ -5,7 +5,7 @@
   "PowerLineFrequency": "n/a",
   "SoftwareFilters": {
     "AuthorsProcessing": {
-      "Description": "Downsampled by the authors to about 100 Hz before release (fs per seizure as released); otherwise as recorded per the deposit ('raw waveform' in the reviewer widgets). Values written unchanged."
+      "Description": "Released at 100–128 Hz after acquisition above 200 Hz. The source does not specify processing filters per trace."
     }
   },
   "HardwareFilters": {
@@ -13,8 +13,8 @@
       "CutoffFrequency": 0.016
     }
   },
-  "Manufacturer": "n/a (centre-specific: XLTek, Nicolet, Natus, Nihon Kohden, NeuroVista)",
-  "iEEGReference": "n/a (not stated in the release)",
+  "Manufacturer": "n/a",
+  "iEEGReference": "n/a",
   "iEEGPlacementScheme": "grid or depth intracranial electrodes (deposit methodology); the channel and electrode type of each trace are not stated",
   "ElectricalStimulation": false,
   "SamplingFrequency": 100.0,

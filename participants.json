@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Local BIDS participant label shared by the recordings from one patient."
+  },
   "age": {
     "Description": "Age at admission (Metadata.xlsx; 0 = no information -> n/a)",
     "Units": "year"
@@ -9,9 +12,6 @@
       "M": "male",
       "F": "female"
     }
-  },
-  "source_numeric_id": {
-    "Description": "Metadata.xlsx 'id' = the 'names' entry in the release .mat files"
   },
   "recording_group": {
     "Description": "DC = DC-coupled amplifier data (Kyoto, Michigan; release DC_Coupled_* files); noDC = AC-coupled data (release noDC_All file)"

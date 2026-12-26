@@ -1,1 +1,16 @@
-/annex/objects/SHA256E-s427--c016f82fc34007f99a2a354ae1dc16671a99cdf9b60bb0b07f4fc73fbf48003e.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-072_task-seizure_acq-dconset_ieeg.eeg
+MarkerFile=sub-072_task-seizure_acq-dconset_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=1
+SamplingInterval=9765.625
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=iEEG,,1.0,uV

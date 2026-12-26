@@ -1,121 +1,121 @@
-participant_id	age	sex	source_numeric_id	recording_group	perucca	sz_location_1	sz_location_2	pathology_1	pathology_2	good_onset	good_offset
-sub-001	20	M	1	noDC	2	front	n/a	cd	n/a	1	1
-sub-002	n/a	n/a	2	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-003	n/a	n/a	3	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-004	n/a	n/a	4	noDC	4	n/a	n/a	n/a	n/a	1	1
-sub-005	n/a	n/a	6	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-006	n/a	n/a	7	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-007	n/a	n/a	8	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-008	n/a	n/a	9	noDC	1	n/a	n/a	n/a	n/a	1	1
-sub-009	n/a	n/a	10	noDC	1	n/a	n/a	n/a	n/a	1	1
-sub-010	n/a	n/a	11	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-011	n/a	n/a	12	noDC	1	n/a	n/a	n/a	n/a	1	1
-sub-012	n/a	n/a	13	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-013	n/a	n/a	14	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-014	n/a	n/a	15	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-015	n/a	n/a	16	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-016	n/a	n/a	17	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-017	n/a	n/a	18	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-018	n/a	F	19	noDC	1	temp	n/a	n/a	n/a	1	1
-sub-019	20	M	20	noDC	2	temp	n/a	n/a	n/a	1	1
-sub-020	n/a	n/a	21	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-021	n/a	n/a	22	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-022	n/a	n/a	23	noDC	2	n/a	n/a	n/a	n/a	1	1
-sub-023	33	F	24	noDC	2	temp	front	gas	tumor	1	1
-sub-024	16	M	25	noDC	4	n/a	n/a	n/a	n/a	1	1
-sub-025	n/a	n/a	26	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-026	6	F	27	noDC	3	n/a	n/a	n/a	n/a	1	1
-sub-027	14	M	28	noDC	5	par	oc	o	n/a	1	1
-sub-028	4	F	29	noDC	2	front	oc	n/a	n/a	1	1
-sub-029	27	F	30	noDC	3	temp	n/a	n/a	n/a	1	1
-sub-030	34	F	32	noDC	3	front	temp	cd	n/a	1	1
-sub-031	39	M	34	noDC	2	temp	n/a	n/a	n/a	1	1
-sub-032	10	M	35	noDC	3	front	n/a	gas	n/a	1	1
-sub-033	16	M	36	noDC	3	temp	n/a	n/a	n/a	1	1
-sub-034	23	F	38	noDC	7	front	n/a	n/a	n/a	1	1
-sub-035	9	M	39	noDC	3	front	n/a	cd	n/a	1	1
-sub-036	n/a	n/a	40	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-037	22	F	41	noDC	3	temp	n/a	gas	n/a	1	1
-sub-038	n/a	n/a	42	noDC	n/a	n/a	n/a	n/a	n/a	1	1
-sub-039	58	M	43	noDC	3	front	temp	n/a	n/a	1	1
-sub-040	26	M	45	noDC	1	par	temp	n/a	n/a	1	1
-sub-041	44	M	46	noDC	2	oc	par	n/a	n/a	1	1
-sub-042	48	M	49	noDC	1	front	temp	n/a	n/a	1	1
-sub-043	51	F	50	noDC	1	oc	par	n/a	n/a	1	1
-sub-044	50	F	51	noDC	1	front	temp	n/a	n/a	1	1
-sub-045	43	M	52	noDC	n/a	temp	n/a	n/a	n/a	1	1
-sub-046	50	M	53	noDC	1	temp	n/a	n/a	n/a	1	1
-sub-047	49	F	54	noDC	2	par	temp	n/a	n/a	1	0
-sub-048	n/a	n/a	55	noDC	5	n/a	n/a	n/a	n/a	1	1
-sub-049	42	M	56	noDC	1	n/a	n/a	cd	n/a	1	1
-sub-050	n/a	n/a	57	noDC	5	n/a	n/a	n/a	n/a	1	1
-sub-051	37	F	58	noDC	2	n/a	n/a	gas	n/a	1	1
-sub-052	32	F	59	noDC	2	n/a	n/a	cd	gas	1	1
-sub-053	14	F	60	noDC	5	n/a	n/a	n/a	n/a	1	1
-sub-054	42	M	61	noDC	1	n/a	n/a	cd	n/a	1	1
-sub-055	3	F	62	noDC	2	n/a	n/a	gas	n/a	1	1
-sub-056	34	M	63	noDC	2	n/a	n/a	gas	n/a	1	1
-sub-057	18	M	64	noDC	1	n/a	n/a	cd	n/a	1	0
-sub-058	21	M	65	noDC	1	n/a	n/a	o	n/a	1	1
-sub-059	35	M	66	noDC	2	n/a	n/a	cd	n/a	1	1
-sub-060	46	M	67	noDC	2	par	oc	cd	n/a	1	1
-sub-061	43	M	68	noDC	2	front	temp	tumor	n/a	1	1
-sub-062	25	F	69	noDC	3	temp	n/a	cd	n/a	1	1
-sub-063	n/a	n/a	70	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-064	n/a	n/a	71	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-065	n/a	n/a	72	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-066	n/a	n/a	73	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-067	n/a	n/a	74	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-068	n/a	n/a	75	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-069	n/a	n/a	76	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-070	26	F	6	DC	3	n/a	n/a	n/a	n/a	1	1
-sub-071	38	M	7	DC	4	par	temp	cd	gas	1	1
-sub-072	25	F	8	DC	4	temp	n/a	n/a	n/a	1	1
-sub-073	9	F	10	DC	1	par	n/a	gas	n/a	1	1
-sub-074	32	M	11	DC	1	temp	n/a	gas	n/a	1	1
-sub-075	24	F	12	DC	1	temp	n/a	cd	n/a	1	1
-sub-076	36	M	13	DC	3	temp	n/a	gas	n/a	1	1
-sub-077	43	M	14	DC	3	temp	front	gas	n/a	1	1
-sub-078	7	M	15	DC	4	temp	n/a	gas	n/a	1	1
-sub-079	29	M	16	DC	2	temp	oc	cd	n/a	1	1
-sub-080	27	F	17	DC	3	temp	n/a	gas	gas	1	1
-sub-081	41	M	18	DC	1	front	n/a	cd	n/a	1	1
-sub-082	59	F	19	DC	1	temp	n/a	gas	n/a	1	1
-sub-083	45	F	20	DC	1	temp	n/a	gas	gas	1	1
-sub-084	30	M	21	DC	1	temp	n/a	cd	n/a	1	1
-sub-085	40	M	22	DC	3	temp	n/a	cd	gas	1	1
-sub-086	29	M	23	DC	1	n/a	n/a	n/a	n/a	1	1
-sub-087	31	M	24	DC	1	n/a	n/a	n/a	n/a	1	1
-sub-088	17	F	25	DC	1	temp	n/a	gas	n/a	1	1
-sub-089	22	F	26	DC	3	n/a	n/a	n/a	n/a	1	1
-sub-090	26	M	27	DC	7	n/a	n/a	n/a	n/a	1	1
-sub-091	14	F	28	DC	1	temp	n/a	tumor	n/a	1	1
-sub-092	48	M	29	DC	3	n/a	n/a	n/a	n/a	1	1
-sub-093	5	M	30	DC	1	temp	n/a	gas	n/a	1	1
-sub-094	13	M	31	DC	1	temp	n/a	gas	n/a	1	0
-sub-095	41	F	32	DC	1	front	n/a	cd	n/a	1	1
-sub-096	5	F	33	DC	1	front	n/a	cd	n/a	1	1
-sub-097	50	F	35	DC	1	temp	n/a	gas	n/a	1	1
-sub-098	43	M	36	DC	1	n/a	n/a	n/a	n/a	1	1
-sub-099	n/a	n/a	37	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-100	n/a	n/a	38	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-101	n/a	n/a	39	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-102	n/a	n/a	40	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-103	n/a	n/a	41	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-104	n/a	n/a	42	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-105	n/a	n/a	43	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-106	n/a	n/a	44	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-107	n/a	n/a	45	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-108	n/a	n/a	46	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-109	n/a	n/a	47	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-110	n/a	n/a	48	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-111	n/a	n/a	49	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-112	n/a	n/a	50	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-sub-113	34	M	902	DC	n/a	front	n/a	tumor	n/a	1	1
-sub-114	23	F	906	DC	4	front	n/a	cd	n/a	0	1
-sub-115	32	F	908	DC	1	par	temp	cd	n/a	1	1
-sub-116	27	M	909	DC	3	front	par	cd	n/a	1	1
-sub-117	23	M	910	DC	5	oc	n/a	cd	n/a	1	1
-sub-118	27	M	911	DC	3	temp	n/a	cd	n/a	1	1
-sub-119	38	F	913	DC	2	temp	n/a	cd	n/a	1	1
-sub-120	34	M	916	DC	3	temp	par	cd	gas	1	1
+participant_id	age	sex	recording_group	perucca	sz_location_1	sz_location_2	pathology_1	pathology_2	good_onset	good_offset
+sub-001	20	M	noDC	2	front	n/a	cd	n/a	1	1
+sub-002	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-003	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-004	n/a	n/a	noDC	4	n/a	n/a	n/a	n/a	1	1
+sub-005	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-006	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-007	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-008	n/a	n/a	noDC	1	n/a	n/a	n/a	n/a	1	1
+sub-009	n/a	n/a	noDC	1	n/a	n/a	n/a	n/a	1	1
+sub-010	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-011	n/a	n/a	noDC	1	n/a	n/a	n/a	n/a	1	1
+sub-012	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-013	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-014	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-015	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-016	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-017	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-018	n/a	F	noDC	1	temp	n/a	n/a	n/a	1	1
+sub-019	20	M	noDC	2	temp	n/a	n/a	n/a	1	1
+sub-020	n/a	n/a	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-021	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-022	n/a	n/a	noDC	2	n/a	n/a	n/a	n/a	1	1
+sub-023	33	F	noDC	2	temp	front	gas	tumor	1	1
+sub-024	16	M	noDC	4	n/a	n/a	n/a	n/a	1	1
+sub-025	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-026	6	F	noDC	3	n/a	n/a	n/a	n/a	1	1
+sub-027	14	M	noDC	5	par	oc	o	n/a	1	1
+sub-028	4	F	noDC	2	front	oc	n/a	n/a	1	1
+sub-029	27	F	noDC	3	temp	n/a	n/a	n/a	1	1
+sub-030	34	F	noDC	3	front	temp	cd	n/a	1	1
+sub-031	39	M	noDC	2	temp	n/a	n/a	n/a	1	1
+sub-032	10	M	noDC	3	front	n/a	gas	n/a	1	1
+sub-033	16	M	noDC	3	temp	n/a	n/a	n/a	1	1
+sub-034	23	F	noDC	7	front	n/a	n/a	n/a	1	1
+sub-035	9	M	noDC	3	front	n/a	cd	n/a	1	1
+sub-036	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-037	22	F	noDC	3	temp	n/a	gas	n/a	1	1
+sub-038	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	1	1
+sub-039	58	M	noDC	3	front	temp	n/a	n/a	1	1
+sub-040	26	M	noDC	1	par	temp	n/a	n/a	1	1
+sub-041	44	M	noDC	2	oc	par	n/a	n/a	1	1
+sub-042	48	M	noDC	1	front	temp	n/a	n/a	1	1
+sub-043	51	F	noDC	1	oc	par	n/a	n/a	1	1
+sub-044	50	F	noDC	1	front	temp	n/a	n/a	1	1
+sub-045	43	M	noDC	n/a	temp	n/a	n/a	n/a	1	1
+sub-046	50	M	noDC	1	temp	n/a	n/a	n/a	1	1
+sub-047	49	F	noDC	2	par	temp	n/a	n/a	1	0
+sub-048	n/a	n/a	noDC	5	n/a	n/a	n/a	n/a	1	1
+sub-049	42	M	noDC	1	n/a	n/a	cd	n/a	1	1
+sub-050	n/a	n/a	noDC	5	n/a	n/a	n/a	n/a	1	1
+sub-051	37	F	noDC	2	n/a	n/a	gas	n/a	1	1
+sub-052	32	F	noDC	2	n/a	n/a	cd	gas	1	1
+sub-053	14	F	noDC	5	n/a	n/a	n/a	n/a	1	1
+sub-054	42	M	noDC	1	n/a	n/a	cd	n/a	1	1
+sub-055	3	F	noDC	2	n/a	n/a	gas	n/a	1	1
+sub-056	34	M	noDC	2	n/a	n/a	gas	n/a	1	1
+sub-057	18	M	noDC	1	n/a	n/a	cd	n/a	1	0
+sub-058	21	M	noDC	1	n/a	n/a	o	n/a	1	1
+sub-059	35	M	noDC	2	n/a	n/a	cd	n/a	1	1
+sub-060	46	M	noDC	2	par	oc	cd	n/a	1	1
+sub-061	43	M	noDC	2	front	temp	tumor	n/a	1	1
+sub-062	25	F	noDC	3	temp	n/a	cd	n/a	1	1
+sub-063	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-064	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-065	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-066	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-067	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-068	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-069	n/a	n/a	noDC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-070	26	F	DC	3	n/a	n/a	n/a	n/a	1	1
+sub-071	38	M	DC	4	par	temp	cd	gas	1	1
+sub-072	25	F	DC	4	temp	n/a	n/a	n/a	1	1
+sub-073	9	F	DC	1	par	n/a	gas	n/a	1	1
+sub-074	32	M	DC	1	temp	n/a	gas	n/a	1	1
+sub-075	24	F	DC	1	temp	n/a	cd	n/a	1	1
+sub-076	36	M	DC	3	temp	n/a	gas	n/a	1	1
+sub-077	43	M	DC	3	temp	front	gas	n/a	1	1
+sub-078	7	M	DC	4	temp	n/a	gas	n/a	1	1
+sub-079	29	M	DC	2	temp	oc	cd	n/a	1	1
+sub-080	27	F	DC	3	temp	n/a	gas	gas	1	1
+sub-081	41	M	DC	1	front	n/a	cd	n/a	1	1
+sub-082	59	F	DC	1	temp	n/a	gas	n/a	1	1
+sub-083	45	F	DC	1	temp	n/a	gas	gas	1	1
+sub-084	30	M	DC	1	temp	n/a	cd	n/a	1	1
+sub-085	40	M	DC	3	temp	n/a	cd	gas	1	1
+sub-086	29	M	DC	1	n/a	n/a	n/a	n/a	1	1
+sub-087	31	M	DC	1	n/a	n/a	n/a	n/a	1	1
+sub-088	17	F	DC	1	temp	n/a	gas	n/a	1	1
+sub-089	22	F	DC	3	n/a	n/a	n/a	n/a	1	1
+sub-090	26	M	DC	7	n/a	n/a	n/a	n/a	1	1
+sub-091	14	F	DC	1	temp	n/a	tumor	n/a	1	1
+sub-092	48	M	DC	3	n/a	n/a	n/a	n/a	1	1
+sub-093	5	M	DC	1	temp	n/a	gas	n/a	1	1
+sub-094	13	M	DC	1	temp	n/a	gas	n/a	1	0
+sub-095	41	F	DC	1	front	n/a	cd	n/a	1	1
+sub-096	5	F	DC	1	front	n/a	cd	n/a	1	1
+sub-097	50	F	DC	1	temp	n/a	gas	n/a	1	1
+sub-098	43	M	DC	1	n/a	n/a	n/a	n/a	1	1
+sub-099	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-100	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-101	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-102	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-103	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-104	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-105	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-106	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-107	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-108	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-109	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-110	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-111	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-112	n/a	n/a	DC	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-113	34	M	DC	n/a	front	n/a	tumor	n/a	1	1
+sub-114	23	F	DC	4	front	n/a	cd	n/a	0	1
+sub-115	32	F	DC	1	par	temp	cd	n/a	1	1
+sub-116	27	M	DC	3	front	par	cd	n/a	1	1
+sub-117	23	M	DC	5	oc	n/a	cd	n/a	1	1
+sub-118	27	M	DC	3	temp	n/a	cd	n/a	1	1
+sub-119	38	F	DC	2	temp	n/a	cd	n/a	1	1
+sub-120	34	M	DC	3	temp	par	cd	gas	1	1

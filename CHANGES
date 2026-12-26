@@ -1,3 +1,7 @@
+1.0.12	2026-12-26
+	- Removed source codes and numeric links from documentation, participant metadata and BrainVision headers. Updated the converter to omit linkage reports and the clinical workbook.
+	- Documented the downsampled derivative, recording pairs, clinical linkage risk and consent. Refreshed NeuralReport and clarified equipment and reference metadata.
+
 1.0.11	2026-12-26
 	- Aligned the README.md title heading to the exact registered upstream title (Epidynamics: Navigating the map of seizure dynamics - Code & Data).
 
@@ -8,7 +12,7 @@
 	- Removed dangling sourcedata/deepblue-ejhy-5h41 path references from README.
 
 1.0.8	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Renamed conversion scripts in code/ to descriptive module names and replaced absolute cluster paths with <PATH_TO_DATA> placeholders (no files deleted).
 	- Renamed README to README.md, updated EthicsApprovals with the verbatim eLife 2020 (doi:10.7554/eLife.55632) ethics statement, added Recording specifications and Directory layout sections, and verified official CC-BY-NC-4.0 LICENSE file.
 	- Removed source_id crosswalk column from participants.tsv/participants.json, documented 124 upstream source files in README.md, and normalized CHANGES headers to tab-separated semver format.
