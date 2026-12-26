@@ -4,7 +4,7 @@ The original source files (sourcedata/) are not part of this NEMAR copy: they we
 
 ## What this dataset is
 
-BIDS (raw) iEEG dataset: A taxonomy of seizure dynamotypes - Code & Data. This deposit contains 120 participant(s); 171 iEEG recording(s); task(s): seizure. Source record: https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142.
+BIDS (raw) iEEG dataset: Epidynamics: Navigating the map of seizure dynamics - Code & Data. This deposit contains 120 participant(s); 171 iEEG recording(s); task(s): seizure. Source record: https://deepblue.lib.umich.edu/data/concern/data_sets/6q182k142.
 120 seizures, one per patient, from seven epilepsy centres (University of Michigan, Mayo Clinic, Hospital of the University
 of Pennsylvania, Children's Hospital of Philadelphia, University of Melbourne, University of Freiburg, Kyoto University
 Hospital), released by Crisp, Saggio, Scott, Stacey, Nakatani, Gliske and Lin on University of Michigan Deep Blue Data under
