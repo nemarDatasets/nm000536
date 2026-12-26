@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "Single-channel intracranial EEG recordings of 120 seizures, one per patient, from seven epilepsy centres, released to study seizure onset and offset bifurcations (dynamotypes). The BIDS conversion contains 171 recordings downsampled to about 100-125 Hz, with author-marked seizure start and stop events and participant metadata including age, sex, onset class, lobes and pathology. It supports analysis of seizure dynamics and the taxonomy of seizure dynamotypes.",
-  "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment; only the Kyoto and Michigan amplifiers were DC-coupled. Data were deidentified locally and downsampled by the original authors. Each seizure is stored as a single-channel BrainVision float32 trace, with the authors' seizure start and stop marked as events.",
+  "description": "A BIDS-formatted intracranial EEG dataset of 120 seizures, one per patient, from seven epilepsy centres, released to study seizure onset and offset bifurcations (dynamotypes). Each recording is a single downsampled channel with author-marked seizure start and stop times. Participant metadata include age, sex, onset class, onset lobes and pathology. DC-coupled recordings are provided in separate onset and offset review versions.",
+  "methods_description": "Seizures were recorded with grid or depth intracranial electrodes using each centre's clinical equipment. Only the Kyoto and Michigan amplifiers were DC-coupled. Waveforms were downsampled by the original authors to 100-128 Hz and converted to single-channel BrainVision float32 files, with seizure start and stop markers stored as events.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,7 +60,7 @@
     {
       "identifier": "10.1101/2020.02.08.940072",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000536",
@@ -75,7 +75,7 @@
     {
       "identifier": "10.7554/eLife.55632",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "64bb3e0e9bf2675e3a98ba073a82715e50fd363c9f968a41aa4fbf70bc9a14bb"
+  "source_hash": "5b8d36ad06f84838eb8adabca902f074330c390ed62f507b336a4dd12558b9d7"
 }
