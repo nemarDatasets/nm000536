@@ -1,42 +1,45 @@
+1.0.13	2026-12-26
+  - Listed the sampling rates in the README and normalized the change log indentation.
+
 1.0.12	2026-12-26
-	- Removed source codes and numeric links from documentation, participant metadata and BrainVision headers. Updated the converter to omit linkage reports and the clinical workbook.
-	- Documented the downsampled derivative, recording pairs, clinical linkage risk and consent. Refreshed NeuralReport and clarified equipment and reference metadata.
+  - Removed source codes and numeric links from documentation, participant metadata and BrainVision headers. Updated the converter to omit linkage reports and the clinical workbook.
+  - Documented the downsampled derivative, recording pairs, clinical linkage risk and consent. Refreshed NeuralReport and clarified equipment and reference metadata.
 
 1.0.11	2026-12-26
-	- Aligned the README.md title heading to the exact registered upstream title (Epidynamics: Navigating the map of seizure dynamics - Code & Data).
+  - Aligned the README.md title heading to the exact registered upstream title (Epidynamics: Navigating the map of seizure dynamics - Code & Data).
 
 1.0.10	2026-12-26
-	- Removed remaining references to the removed 124 upstream source files in README.md and corrected the stated sampling rate range to 100-128 Hz.
+  - Removed remaining references to the removed 124 upstream source files in README.md and corrected the stated sampling rate range to 100-128 Hz.
 
 1.0.9	2026-12-26
-	- Removed dangling sourcedata/deepblue-ejhy-5h41 path references from README.
+  - Removed dangling sourcedata/deepblue-ejhy-5h41 path references from README.
 
 1.0.8	2026-12-20
-	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- Renamed conversion scripts in code/ to descriptive module names and replaced absolute cluster paths with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, updated EthicsApprovals with the verbatim eLife 2020 (doi:10.7554/eLife.55632) ethics statement, added Recording specifications and Directory layout sections, and verified official CC-BY-NC-4.0 LICENSE file.
-	- Removed source_id crosswalk column from participants.tsv/participants.json, documented 124 upstream source files in README.md, and normalized CHANGES headers to tab-separated semver format.
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+  - Renamed conversion scripts in code/ to descriptive module names and replaced absolute cluster paths with <PATH_TO_DATA> placeholders (no files deleted).
+  - Renamed README to README.md, updated EthicsApprovals with the verbatim eLife 2020 (doi:10.7554/eLife.55632) ethics statement, added Recording specifications and Directory layout sections, and verified official CC-BY-NC-4.0 LICENSE file.
+  - Removed source_id crosswalk column from participants.tsv/participants.json, documented 124 upstream source files in README.md, and normalized CHANGES headers to tab-separated semver format.
 
 1.0.7	2026-12-16
-	- Added verbatim CC-BY-NC-4.0 LICENSE file matching dataset_description.json.
+  - Added verbatim CC-BY-NC-4.0 LICENSE file matching dataset_description.json.
 
 1.0.6	2026-12-15
-	- Updated metadata date.
+  - Updated metadata date.
 
 1.0.5	2026-12-04
-	- Removed 1 auxiliary document/image file and updated overview, conversion, and licence sections in README.
+  - Removed 1 auxiliary document/image file and updated overview, conversion, and licence sections in README.
 
 1.0.4	2026-12-02
-	- Restored upstream author title in dataset_description.json and updated SourceDatasets DOI and README metadata.
+  - Restored upstream author title in dataset_description.json and updated SourceDatasets DOI and README metadata.
 
 1.0.3	2026-11-25
-	- Updated dataset Name, .nemar/metadata.json title, and audit disposition notes in README.
+  - Updated dataset Name, .nemar/metadata.json title, and audit disposition notes in README.
 
 1.0.2	2026-10-18
-	- Renamed events.tsv column description to event_description for MNE-BIDS compatibility and added Duplicates and overlaps notes to README.
+  - Renamed events.tsv column description to event_description for MNE-BIDS compatibility and added Duplicates and overlaps notes to README.
 
 1.0.1	2026-10-16
-	- Documented amplitude scales and DC offsets for sub-019, sub-021, sub-022, sub-023, sub-042, and sub-044 in README and channels.tsv.
+  - Documented amplitude scales and DC offsets for sub-019, sub-021, sub-022, sub-023, sub-042, and sub-044 in README and channels.tsv.
 
 1.0.0	2026-10-14
-	- Initial BIDS repackaging of University of Michigan Deep Blue Data doi:10.7302/ejhy-5h41.
+  - Initial BIDS repackaging of University of Michigan Deep Blue Data doi:10.7302/ejhy-5h41.

@@ -12,7 +12,7 @@ The conversion covers three human waveform arrays under `Data Analysis/Data` and
 
 The centres acquired grid or depth recordings above 200 Hz using XLTek, Nicolet, Natus, Nihon Kohden or NeuroVista equipment. Kyoto and Michigan contributed the DC-coupled recordings. The release gives neither a manufacturer nor a reference for each individual trace. Those fields are marked `n/a`. The single channel is labelled `iEEG` and typed `MISC` because the contact type is unspecified. Electrode coordinates are unavailable.
 
-The conversion writes the released samples as BrainVision float32 at the supplied rates of 100–128 Hz. The microvolt label in the headers is a conversion assumption. The source does not establish absolute units. Five traces have large offsets and one has unusually low amplitude, as documented in the channel tables. Check the baseline and scale before comparing amplitudes.
+The conversion writes the released samples as BrainVision float32 at the supplied rates of 100–128 Hz. Rounded to two decimal places, these rates are 100, 100.48, 102.4, 124.98 and 128 Hz. The microvolt label in the headers is a conversion assumption. The source does not establish absolute units. Five traces have large offsets and one has unusually low amplitude, as documented in the channel tables. Check the baseline and scale before comparing amplitudes.
 
 ## Task and events
 
