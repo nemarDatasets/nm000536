@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000536-blue)](https://doi.org/10.82901/nemar.nm000536)
+
 # Epidynamics: Navigating the map of seizure dynamics - Code & Data
 
 This BIDS derivative contains downsampled, single-channel intracranial EEG from seven epilepsy centres. Each of the 120 patients contributed one seizure. The 171 BrainVision recordings span 13.7232 hours when both review versions of DC-coupled seizures are counted.
