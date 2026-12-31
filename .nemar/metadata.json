@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Epidynamics: Navigating the map of seizure dynamics - Code & Data",
-  "description": "A BIDS derivative of downsampled, single-channel intracranial EEG seizure recordings from 120 epilepsy patients across seven centres, with one seizure per patient. The 171 BrainVision recordings include AC-coupled and DC-coupled seizures with onset and offset reviews. The data support study of seizure dynamics and dynamotype classification, and were converted from the original Epidynamics Deep Blue Data release.",
-  "methods_description": "Grid or depth intracranial EEG was acquired above 200 Hz with XLTek, Nicolet, Natus, Nihon Kohden or NeuroVista systems. The authors' downsampled single-channel segments (100-128 Hz) were converted to BrainVision float32 with seizure onset and duration events and selected clinical attributes. Kyoto and Michigan contributed the DC-coupled recordings.",
+  "description": "A BIDS derivative of downsampled, single-channel intracranial EEG seizure recordings from 120 epilepsy patients across seven centres, each contributing one seizure. The 171 BrainVision recordings include AC-coupled recordings and DC-coupled recordings with separate onset and offset reviews. Seizure onset and duration annotations and selected clinical attributes are provided to support studies of seizure dynamics and dynamotype classification.",
+  "methods_description": "Grid or depth intracranial EEG was acquired above 200 Hz with XLTek, Nicolet, Natus, Nihon Kohden or NeuroVista systems. The authors' downsampled single-channel segments (100-128 Hz) were converted to BrainVision float32 format with seizure events from the source start and stop times. The microvolt unit label is a conversion assumption.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,6 +40,9 @@
     },
     {
       "term": "seizure dynamics"
+    },
+    {
+      "term": "bifurcation"
     },
     {
       "term": "dynamotypes"
@@ -87,7 +90,7 @@
     "ieeg"
   ],
   "sizes": [
-    "13.08 MB (293 files)"
+    "13.01 MB (122 files)"
   ],
   "formats": [
     ".eeg",
@@ -100,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3888748f3e0d532b56ad9a01f455fcbfa573b4d68e83a1ebaa0f3889808c6b29"
+  "source_hash": "af95ec31aa075ff998f8c882d4adcfb756c92a3b65dc7c0b5bd36b3025ca6971"
 }
