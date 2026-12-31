@@ -32,7 +32,7 @@ The participant table and dictionary describe the recording group, age at admiss
 
 The link between BIDS labels and source study codes has been removed and is not part of the current dataset. The current files exclude the conversion report and clinical workbook. The participant table omits source identifiers, and the BrainVision headers omit source row numbers and patient codes.
 
-Earlier revisions contained study codes that could link records to age, sex and pathology. Even without names, rare combinations of clinical attributes or matching waveforms could identify corresponding records in other collections. Treat the data as coded clinical information and do not attempt re-identification. Historical copies require separate removal by the archive administrators before publication.
+Earlier versions show the study codes that the source release publishes. Even without names, rare combinations of clinical attributes or matching waveforms could identify corresponding records in other collections. Treat the data as coded clinical information and do not attempt re-identification.
 
 ## Ethics and citation
 
