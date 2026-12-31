@@ -38,7 +38,7 @@
   "GeneratedBy": [
     {
       "Name": "convert_epidynamics.py",
-      "Description": "Converted the authors\u2019 downsampled single-channel seizure segments to BrainVision float32 with seizure events and selected clinical attributes."
+      "Description": "Converted the authors’ downsampled single-channel seizure segments to BrainVision float32 with seizure events and selected clinical attributes."
     }
   ],
   "EthicsApprovals": [
@@ -46,5 +46,6 @@
   ],
   "Funding": [
     "National Institutes of Health (NIH) AWD002118"
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000536"
 }
